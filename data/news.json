@@ -1,10 +1,246 @@
 [
   {
+    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kcjBySUpncDJoNFVaTG5qaDBSNlRtYXY4MGNZcVB2LVhnNTVIVXJwNmhXX0kyWmt0Z0tpLTNQUVdSYlZzQ2pPQ2dCTFZoVDBp?oc=5",
+    "title": "練馬区田柄で土地を取得 住友不動産",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kcjBySUpncDJoNFVaTG5qaDBSNlRtYXY4MGNZcVB2LVhnNTVIVXJwNmhXX0kyWmt0Z0tpLTNQUVdSYlZzQ2pPQ2dCTFZoVDBp?oc=5",
+    "source": "住宅新報",
+    "date": "2026-11-29T23:15:00.000Z",
+    "tags": [
+      "不動産・市場",
+      "開発・デベロッパー",
+      "住友"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ySmlaU1pDeWFzSzlGWTVUOWtWSVN1WWkwTGJnbU9yYmd0NHJraG45cWN0M1hxWFUyR04xN2J2TlJrdVRfejRIMlgwTy05ZGpLMXdsaG5xTWZNQzdmTjZEZjhIMlc2RHNzTGc?oc=5",
+    "title": "越境学習型 次世代リーダー育成「ALIVE」、1泊2日のコンパクト版「ACTIVE」と、海外版「WAVE」の説明会を開催！秋期プロジェクトもいよいよ最終章、Session4オブザーブ参加者募集中！",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ySmlaU1pDeWFzSzlGWTVUOWtWSVN1WWkwTGJnbU9yYmd0NHJraG45cWN0M1hxWFUyR04xN2J2TlJrdVRfejRIMlgwTy05ZGpLMXdsaG5xTWZNQzdmTjZEZjhIMlc2RHNzTGc?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-11-29T23:00:02.000Z",
+    "tags": [
+      "大和",
+      "開発・デベロッパー"
+    ],
+    "summary": "",
+    "kind": "press"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ua3A0RGJTV005VVRDSTNmeDBBbWp5R2lOS0lPcU1iQ3RIQ1o1dFNXWTdSQ2xSczUtY2l5LS1tUGFkYTA5ZGIwXzBHZmFyajJDdWc?oc=5",
+    "title": "中古アパートの修繕祭りとチーム作り",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ua3A0RGJTV005VVRDSTNmeDBBbWp5R2lOS0lPcU1iQ3RIQ1o1dFNXWTdSQ2xSczUtY2l5LS1tUGFkYTA5ZGIwXzBHZmFyajJDdWc?oc=5",
+    "source": "健美家",
+    "date": "2026-11-29T22:00:00.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://toyokeizai.net/articles/-/966026",
+    "title": "スズラン前橋店の閉店は｢もったいなかった｣…事業費470億円に膨張､再開発の迷走が老舗百貨店にもたらした\"哀しい結末\" | ライフ | 東洋経済オンライン",
+    "url": "https://toyokeizai.net/articles/-/966026?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "source": "東洋経済オンライン",
+    "date": "2026-11-29T21:45:00.000Z",
+    "tags": [
+      "開発・デベロッパー"
+    ],
+    "summary": "かつて街の象徴だった百貨店が､なぜ姿を消してしまうのか――群馬県前橋市で最後の百貨店｢スズラン前橋店｣が閉店に至るまでの裏側には､40年に及ぶ再開発の迷走と経営判断の苦悩がありました。",
+    "kind": "news"
+  },
+  {
+    "id": "https://toyokeizai.net/articles/-/963555",
+    "title": "中国でマンションが\"白菜の価格\"まで大暴落…5000万円の部屋が1000万円に沈み｢手の施しようがない｣不動産不況の実態 | ライフ | 東洋経済オンライン",
+    "url": "https://toyokeizai.net/articles/-/963555?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "source": "東洋経済オンライン",
+    "date": "2026-11-29T21:15:00.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "中国の不動産価格が｢白菜価｣､つまり白菜並みに激安となった現状をご存知でしょうか。不動産不況が歴史的な規模で進み､市場や政策の裏側で何が起きているのか。苦境の背景と､今後の展望に迫ります。",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tRjhkR1lMV1lYOGtpai1ya29UelUxMnEtb2ZGaEdJQkotbGo4aHlaUEtEeVN4Y1pvamU5UkM4VS10dWtsRzhqcHlpOWluN3k1M3hmeEpvOGlmajBQVHVodzZCU01RQQ?oc=5",
+    "title": "LPガス、賃貸住宅オーナーに対する利益供与は一切ダメ。資源エネルギー庁が方向転換",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tRjhkR1lMV1lYOGtpai1ya29UelUxMnEtb2ZGaEdJQkotbGo4aHlaUEtEeVN4Y1pvamU5UkM4VS10dWtsRzhqcHlpOWluN3k1M3hmeEpvOGlmajBQVHVodzZCU01RQQ?oc=5",
+    "source": "健美家",
+    "date": "2026-11-29T21:08:34.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xMUw4STVOVmNQRVRzc3VMNUVxTE9jQk1wcnczSTU0cXh4YllxQmw5SHh4cHU4WWNJYXNGYnZqSW1aenBzYmtr?oc=5",
+    "title": "公園通り西地区再開発（東京都渋谷区）／都が権利変換計画を認可",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xMUw4STVOVmNQRVRzc3VMNUVxTE9jQk1wcnczSTU0cXh4YllxQmw5SHh4cHU4WWNJYXNGYnZqSW1aenBzYmtr?oc=5",
+    "source": "日刊建設工業新聞",
+    "date": "2026-11-29T21:02:32.000Z",
+    "tags": [
+      "開発・デベロッパー",
+      "建設"
+    ],
+    "summary": "渋谷区役所（東京都渋谷区）の南側エリアに２棟総延べ８・５万平方メートル規模の施設を建設する「公園通り西地区第一種市街地再開発事業」が着工に向けて前進した。２７日に東京都が権利変換計画を認可した。２０２５年９月に都から組 […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pNHBkTjZfWGZsYmo5SFNyaXVpSmU4RG1CNEdOMnFRdTNaZy1hMHNMWjN4YXBTaU5lNlZOa0UycE9XaDRGaWkwUWRhek1nSFBI?oc=5",
+    "title": "住宅ローン選びの解説ページ新設、住金機構協力の動画も公開 福岡県",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pNHBkTjZfWGZsYmo5SFNyaXVpSmU4RG1CNEdOMnFRdTNaZy1hMHNMWjN4YXBTaU5lNlZOa0UycE9XaDRGaWkwUWRhek1nSFBI?oc=5",
+    "source": "住宅新報",
+    "date": "2026-11-29T21:00:00.000Z",
+    "tags": [
+      "住宅ローン"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://toyokeizai.net/articles/-/965998",
+    "title": "食料品減税に対応､すかいらーく会長が語る｢ゴーストレストラン出店戦略｣の課題と勝算…コロナ禍に出した店は既に撤退 | ビジネス | 東洋経済オンライン",
+    "url": "https://toyokeizai.net/articles/-/965998?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "source": "東洋経済オンライン",
+    "date": "2026-11-29T21:00:00.000Z",
+    "tags": [
+      "住宅ローン"
+    ],
+    "summary": "――食料品減税が外食に及ぼす影響をどうみていますか。 そうとうあると思う。食料品減税の施行直後には、せっかくだからと「テイクアウトや宅配を利用してみよう」「家で食事をつくってみよう」という動き…",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVEFFbXNacXdMcndGWXZqZC1Sb3k5UFVQU0UyZzd4NWYtXzdJS0pidExESkxEakhRMER1Q0dTcUR6N1RObVJKdVJ2b3JROFNmNUJhWmlabnh1dS1vblVrMnJXQzhVdEZGQWJ4TQ?oc=5",
+    "title": "建設現場のデジタルツイン普及へ、「データの一元管理が欠かせない」",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVEFFbXNacXdMcndGWXZqZC1Sb3k5UFVQU0UyZzd4NWYtXzdJS0pidExESkxEakhRMER1Q0dTcUR6N1RObVJKdVJ2b3JROFNmNUJhWmlabnh1dS1vblVrMnJXQzhVdEZGQWJ4TQ?oc=5",
+    "source": "日経クロステック",
+    "date": "2026-11-29T20:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZVViTzN6OU1hcUFzZ1JBaF9FcEVUTDJIQ2Z5ZmlqVVhjaEZ3Njg3UEEwbTRpSkhOQnpzanJMSkF3QkY3OHhiX0xEODJuZ1N6NGRNb1ZmZTh0ZVNkVERnUXRNMkdIWlVpYXJuMQ?oc=5",
+    "title": "世界各地で建設進む「AIデータセンター」、消費電力や発熱量の大きさが課題",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZVViTzN6OU1hcUFzZ1JBaF9FcEVUTDJIQ2Z5ZmlqVVhjaEZ3Njg3UEEwbTRpSkhOQnpzanJMSkF3QkY3OHhiX0xEODJuZ1N6NGRNb1ZmZTh0ZVNkVERnUXRNMkdIWlVpYXJuMQ?oc=5",
+    "source": "日経クロステック",
+    "date": "2026-11-29T20:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GS2V0S0VNYXZVdEJTS3RvTVVjaFdWdzVFSzJkQWJyYmUwSjktc0duQkVURDRVRkhkVzRpUFlVcjVfV2VIY1p3dDAyaGItRlNmV3BYZm5YWXBlMnE0TTNrZVI4SG1UTGFWbFlrYg?oc=5",
+    "title": "長期脱炭素電源オークションのルール変更に注意、2027年1月に第4回入札",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GS2V0S0VNYXZVdEJTS3RvTVVjaFdWdzVFSzJkQWJyYmUwSjktc0duQkVURDRVRkhkVzRpUFlVcjVfV2VIY1p3dDAyaGItRlNmV3BYZm5YWXBlMnE0TTNrZVI4SG1UTGFWbFlrYg?oc=5",
+    "source": "日経クロステック",
+    "date": "2026-11-29T20:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmeTMwTjF1bzN4SF9CR1JfdGRReHM0V3o2MDZBdVVyTDFOd3ptUUJsS0U1ZjBpczhJel9ZWjRZOF9uOU83MXBHb3ZET2hFa2VQ?oc=5",
+    "title": "渋谷の公園通り西再開発組合、東急不/32年度竣工目指す/多機能融合の複合施設",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmeTMwTjF1bzN4SF9CR1JfdGRReHM0V3o2MDZBdVVyTDFOd3ptUUJsS0U1ZjBpczhJel9ZWjRZOF9uOU83MXBHb3ZET2hFa2VQ?oc=5",
+    "source": "建設通信新聞Digital",
+    "date": "2026-11-29T19:55:00.000Z",
+    "tags": [
+      "開発・デベロッパー",
+      "建設"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxZEdoVkNlbm14Sml1Y2JNSWpyaVBBUGRvUTYyN2pzUDJJTTZGTHVFcUg1YS1KMHFRck9fVFFYbko4NHhFaEE3NlMwMU02QWp3QmVqWHhjMDA?oc=5",
+    "title": "3月1日から受付/堺宮園住宅用地売却入札2件/大阪府",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxZEdoVkNlbm14Sml1Y2JNSWpyaVBBUGRvUTYyN2pzUDJJTTZGTHVFcUg1YS1KMHFRck9fVFFYbko4NHhFaEE3NlMwMU02QWp3QmVqWHhjMDA?oc=5",
+    "source": "建設通信新聞Digital",
+    "date": "2026-11-29T19:55:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.kensetsunews.com/archives/1315299",
+    "title": "武蔵野市/公会堂改修中止し解体/暫定施設と広場整備/早期に基本計画改定",
+    "url": "https://www.kensetsunews.com/archives/1315299",
+    "source": "建設通信新聞Digital（関東・甲信越）",
+    "date": "2026-11-29T19:55:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "東京都武蔵野市は、武蔵野公会堂の改修を中止し、解体する方針を示した。７月と１０月開催の全員協議会で…",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtY004YnlSRTRjQW12anFRTmo2MHJCbkxSZy1pNUQxMTYxcHowdW9vRkNXOVpUMTJLbE5kbFZrZ3JYSjZzbEx3czdyTHI?oc=5",
+    "title": "不動産会社の40歳年収ランキング【全34社・2026最新版】12位オープンハウス、5位東急不動産HD、1位は？",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtY004YnlSRTRjQW12anFRTmo2MHJCbkxSZy1pNUQxMTYxcHowdW9vRkNXOVpUMTJLbE5kbFZrZ3JYSjZzbEx3czdyTHI?oc=5",
+    "source": "ダイヤモンド・オンライン",
+    "date": "2026-11-29T19:50:00.000Z",
+    "tags": [
+      "不動産・市場",
+      "開発・デベロッパー",
+      "東急",
+      "オープンハウス"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MdDhHd1IxUWs0Zi1aWnpSMEdCWU5RYm5waS05UEJBOUZPbU5QN1RuR1phaEN3cW9GOEJoWlo5eXJsdkZWVVN3VkUzVGI?oc=5",
+    "title": "日銀利上げ「12月と27年3月」で政策金利は1.75％、物価“2％定着”シナリオで重要度増す高市財政政策 | 日銀 早耳深掘",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MdDhHd1IxUWs0Zi1aWnpSMEdCWU5RYm5waS05UEJBOUZPbU5QN1RuR1phaEN3cW9GOEJoWlo5eXJsdkZWVVN3VkUzVGI?oc=5",
+    "source": "ダイヤモンド・オンライン",
+    "date": "2026-11-29T19:20:00.000Z",
+    "tags": [
+      "金利・日銀"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQUhGQlA5VXVoTklxSTgtd3ZYdlAyX1FUQVhhcXVYNTFFUGJHdnFxcHRKa1F5dklPTlhnU2lQNVhwQnBuUi1xQlpaVGJfOHcwX05xdl9USjlJTG1pX1Z5S0U2VmFURmUwNDlMVE9sLUYxaXdFZUxsQlJLT2dPdEZQXzFn?oc=5",
     "title": "【楽待】東京都練馬区 区分マンション | 収益物件数No.1不動産投資サイト",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQUhGQlA5VXVoTklxSTgtd3ZYdlAyX1FUQVhhcXVYNTFFUGJHdnFxcHRKa1F5dklPTlhnU2lQNVhwQnBuUi1xQlpaVGJfOHcwX05xdl9USjlJTG1pX1Z5S0U2VmFURmUwNDlMVE9sLUYxaXdFZUxsQlJLT2dPdEZQXzFn?oc=5",
     "source": "rakumachi.jp",
     "date": "2026-11-29T17:35:13.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2R0QVZqVjZQNkh6dkJyYmdXc1VRT25SN1lOc2dmSndCZkQ4ZGM2T1RFZXRCVUNUQlExYWtuUFpNSk5lakZtT21jMGpsempXeDhLRFY2Ymhod0hXeVlSTTVSMEZiUUlmcG40ZGd4QVE1YkpGaE92QUdwckdQanFheE9B?oc=5",
+    "title": "【楽待】東京都中央区 1棟アパート | 収益物件数No.1不動産投資サイト",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2R0QVZqVjZQNkh6dkJyYmdXc1VRT25SN1lOc2dmSndCZkQ4ZGM2T1RFZXRCVUNUQlExYWtuUFpNSk5lakZtT21jMGpsempXeDhLRFY2Ymhod0hXeVlSTTVSMEZiUUlmcG40ZGd4QVE1YkpGaE92QUdwckdQanFheE9B?oc=5",
+    "source": "rakumachi.jp",
+    "date": "2026-11-29T13:18:20.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXlOT3NqNEpnOHZvM2hXMklzU0FULUtMVThvaTFPaGNnRjJ4SlFIWU9ra1hDbUFRTzZtWUpjSF91RURTSmZOM1BUcnZCaXo3aW1OckVPMDV0UUVTZ1ZSMS1lVTREVm9odjI0Y0FLT1BRdUhELU5PeTJSbTd3UTdFWXRpalhUNjhTQnNiWmZNS2pHcjJUaFpfVXhsQnpSSVVfR1Z6RjBGWWFHSjgwSllpM0pBR25QRU5WS3JuYlo3dzB5SE9YRFZxeWdPOVhXSWIydFpCNGV1clg?oc=5",
+    "title": "「船橋市 マンション価格」の検索結果",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXlOT3NqNEpnOHZvM2hXMklzU0FULUtMVThvaTFPaGNnRjJ4SlFIWU9ra1hDbUFRTzZtWUpjSF91RURTSmZOM1BUcnZCaXo3aW1OckVPMDV0UUVTZ1ZSMS1lVTREVm9odjI0Y0FLT1BRdUhELU5PeTJSbTd3UTdFWXRpalhUNjhTQnNiWmZNS2pHcjJUaFpfVXhsQnpSSVVfR1Z6RjBGWWFHSjgwSllpM0pBR25QRU5WS3JuYlo3dzB5SE9YRFZxeWdPOVhXSWIydFpCNGV1clg?oc=5",
+    "source": "Yahoo!ニュース",
+    "date": "2026-11-29T11:40:02.000Z",
     "tags": [
       "不動産・市場"
     ],
@@ -45,6 +281,18 @@
       "不動産・市場"
     ],
     "summary": "ある不動産投資家は23歳で初めて物件を購入し、12物件まで拡大しました。彼は本業を辞めることができ、現在は不労所得で生活しています。",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91eGlTS3lHbkZ2eC0yUHJBVHBraEtadTdXaHphYWZOYTViOUVZREM5d3Nub19GcVpIR3NLaTZjNzlwVlozb3RtMlROUHM3UlV1WnJVNEpYcWhvUnlVU3V4MER4TVlJRFk?oc=5",
+    "title": "長野県白馬の大規模投資とは？第二のニセコ？駅周辺では賃貸物件が不足！白馬駅周辺の投資チャンスを考える",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91eGlTS3lHbkZ2eC0yUHJBVHBraEtadTdXaHphYWZOYTViOUVZREM5d3Nub19GcVpIR3NLaTZjNzlwVlozb3RtMlROUHM3UlV1WnJVNEpYcWhvUnlVU3V4MER4TVlJRFk?oc=5",
+    "source": "健美家",
+    "date": "2026-11-29T03:00:54.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "",
     "kind": "news"
   },
   {
@@ -108,6 +356,19 @@
     ],
     "summary": "日本の街並みに数多くそびえるタワーマンション。だが､その足元では古き良き団地の暮らしも健在です。老朽化や高齢化に直面する高島平団地では､大規模な再開発と新たなタワマン建設が進行中。伝統と変革が交わる…",
     "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kZVNYMFFiY2FkR2hPNkg2b1F4b3U1R0dzSWh6V1o0SkdrZlBvVTJhalY1QnhNVXRWNUdFcVZKNzZ1emNrNTdyU2s2MTRIckozMGJULUFkRlotTVgxSUpvY09B?oc=5",
+    "title": "【海外】米シアトルの住宅を追加取得、積水ハウス・リート",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kZVNYMFFiY2FkR2hPNkg2b1F4b3U1R0dzSWh6V1o0SkdrZlBvVTJhalY1QnhNVXRWNUdFcVZKNzZ1emNrNTdyU2s2MTRIckozMGJULUFkRlotTVgxSUpvY09B?oc=5",
+    "source": "日経不動産マーケット情報",
+    "date": "2026-11-28T19:18:32.000Z",
+    "tags": [
+      "開発・デベロッパー",
+      "積水"
+    ],
+    "summary": "",
+    "kind": "press"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HS205R0UxMHh3cWh6dk9CWERoUFlERjZnUmN1ZmtlWGNtR2x5dHBmMTV2V0RvbHZSTlhxY0kwNkplcWs4a1F1TGtQTzctUnBnUGtuTS10em9GaklwaVdXMV8ySdIBaEFVX3lxTE5UYU85Vy13YW40eFN1VGJCUHhPeHFBdC14MWN5b0VIZklXUjNwbDhFWHRDVjFucWx2QnFULWZkbFBGSGY2NjNtbk5FNzJBb2lIVWh4RE1QOTk5TV90ZGw2bWVrZHpid2JU?oc=5",
@@ -573,6 +834,18 @@
     "kind": "news"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiSmI2TmRSYjhDbjZfcUZCWVUzZEhnOFVXMmhsX0JGeHNpRk1LanhDclc5SHlNMzR2YktsY3dJSXhnbWpEUFRJYXh1b1ZuM3Zqc1FKeGM3Y0tCcm9xWlJHcjl3?oc=5",
+    "title": "1位は3000億円超の大型取引、2位はトヨタ不動産のビル取得",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiSmI2TmRSYjhDbjZfcUZCWVUzZEhnOFVXMmhsX0JGeHNpRk1LanhDclc5SHlNMzR2YktsY3dJSXhnbWpEUFRJYXh1b1ZuM3Zqc1FKeGM3Y0tCcm9xWlJHcjl3?oc=5",
+    "source": "日経不動産マーケット情報",
+    "date": "2026-11-27T08:00:00.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mRlR2UUtkLURYUzZWdXAzcTJpVXAzelpDcExUUy1aR2tlQV9lV3M2STduQk9rX0FUMUswb0ZMU09FUjR3cGo4T2dIVHlPWmZWNEY4b2Nn?oc=5",
     "title": "三井不動産／台湾に3施設目「ららぽーと高雄」27年3月4日オープン、南部に初出店",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mRlR2UUtkLURYUzZWdXAzcTJpVXAzelpDcExUUy1aR2tlQV9lV3M2STduQk9rX0FUMUswb0ZMU09FUjR3cGo4T2dIVHlPWmZWNEY4b2Nn?oc=5",
@@ -657,6 +930,18 @@
     "date": "2026-11-27T07:00:00.000Z",
     "tags": [
       "建設"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sUTdRYzVDWk1DbThlZlR3aWpnLXNCQVBjdkZNSExzWjd1RzZhSDU3LV9MekRuU28xSTdkQU94YU02Z1o4NFpiVWU4VkFXWkp6MHFoZmZZYmtnT05OZE85ajZn?oc=5",
+    "title": "借り入れ3億円以内で同じ家賃収入！「銀行が融資をつけない物件ほどお宝」の真意とは【第3回】",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sUTdRYzVDWk1DbThlZlR3aWpnLXNCQVBjdkZNSExzWjd1RzZhSDU3LV9MekRuU28xSTdkQU94YU02Z1o4NFpiVWU4VkFXWkp6MHFoZmZZYmtnT05OZE85ajZn?oc=5",
+    "source": "健美家",
+    "date": "2026-11-27T07:00:00.000Z",
+    "tags": [
+      "住宅ローン"
     ],
     "summary": "",
     "kind": "news"
@@ -2115,6 +2400,19 @@
     "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tMmV4cTlFVVhqLWM4YXdicDNXRWttWkxOMFFQSFhOT3NjUHktX3RNVVFJNFFTbFdpTTVKaWQzMnBsQ1Z1eklOWWk5c0JwS3c1UWhFcjdlWkpkeDhnUmVNeUQ4Y01wbngyX1E?oc=5",
     "title": "セガ ラッキーくじオンライン 「ブルーアーカイブ ーふわぷちー Vol.4」販売開始",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tMmV4cTlFVVhqLWM4YXdicDNXRWttWkxOMFFQSFhOT3NjUHktX3RNVVFJNFFTbFdpTTVKaWQzMnBsQ1Z1eklOWWk5c0JwS3c1UWhFcjdlWkpkeDhnUmVNeUQ4Y01wbngyX1E?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-11-26T02:00:02.000Z",
+    "tags": [
+      "住友",
+      "開発・デベロッパー"
+    ],
+    "summary": "",
+    "kind": "press"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGMXVkTjlYalRlRFpab1ByNE82MlVGREljZzhpRmxoODJaMFJRX1pfZFA3eW9wc19DazFGVUZIZmNseDV3ZU9JWUs0cWhIc25zMlBWY3ZSUWI1c0FzRWJwMHNLQjN0SjJ0Ync?oc=5",
+    "title": "ネオキャリア、「第5回新宿アール・ブリュット企業展」に参加 ～自社オフィスで障がいのある方や高齢者などによる福祉アートを展示～",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGMXVkTjlYalRlRFpab1ByNE82MlVGREljZzhpRmxoODJaMFJRX1pfZFA3eW9wc19DazFGVUZIZmNseDV3ZU9JWUs0cWhIc25zMlBWY3ZSUWI1c0FzRWJwMHNLQjN0SjJ0Ync?oc=5",
     "source": "PR TIMES",
     "date": "2026-11-26T02:00:02.000Z",
     "tags": [
@@ -4563,7 +4861,9 @@
     "source": "PR TIMES",
     "date": "2026-11-24T03:05:07.000Z",
     "tags": [
-      "不動産・市場"
+      "不動産・市場",
+      "東建",
+      "開発・デベロッパー"
     ],
     "summary": "",
     "kind": "news"
@@ -5180,6 +5480,30 @@
     "date": "2026-11-23T19:00:00.000Z",
     "tags": [
       "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GQVo2MXl2a3BoQ0FjWXVHUUZ1d2VncXNGbXlPWGJKQ3l6enVCTGtNYVdvMm5JRFRrMi1PSjBUSDluU29vU2xDRUhwUktzLU5vdmc?oc=5",
+    "title": "君津築33年を女性用賃貸に JID 旧社員寮の意匠生かす",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GQVo2MXl2a3BoQ0FjWXVHUUZ1d2VncXNGbXlPWGJKQ3l6enVCTGtNYVdvMm5JRFRrMi1PSjBUSDluU29vU2xDRUhwUktzLU5vdmc?oc=5",
+    "source": "住宅新報",
+    "date": "2026-11-23T15:12:18.000Z",
+    "tags": [
+      "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lc3Ixa2VweUJ0RVo3RC04U2UtdGNYNFprRnpRRkwzRlNONmhDTDJhdzlReGNYeHdOT1lrWUh6a0JDMHRDOGRQbVo5UVVaN1ZTSkE?oc=5",
+    "title": "一建設と東京モード学園、茨城・古河で内覧会 学生の提案で建て売り住宅",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lc3Ixa2VweUJ0RVo3RC04U2UtdGNYNFprRnpRRkwzRlNONmhDTDJhdzlReGNYeHdOT1lrWUh6a0JDMHRDOGRQbVo5UVVaN1ZTSkE?oc=5",
+    "source": "住宅新報",
+    "date": "2026-11-23T15:12:17.000Z",
+    "tags": [
+      "建設"
     ],
     "summary": "",
     "kind": "news"
@@ -8093,6 +8417,18 @@
     "date": "2026-11-19T08:00:00.000Z",
     "tags": [
       "不動産・市場"
+    ],
+    "summary": "",
+    "kind": "news"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BMDUzNWxpQlhlcEtOaEtOMWRyLUx4aVd3WTdKSFVTSWl3OW1GY3N5VmJYYjVCMUlJMVhsT09lSW9qeUJ4MVVvUg?oc=5",
+    "title": "植田日銀総裁 現在の金融環境は緩和的",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BMDUzNWxpQlhlcEtOaEtOMWRyLUx4aVd3WTdKSFVTSWl3OW1GY3N5VmJYYjVCMUlJMVhsT09lSW9qeUJ4MVVvUg?oc=5",
+    "source": "みんかぶ",
+    "date": "2026-11-19T08:00:00.000Z",
+    "tags": [
+      "金利・日銀"
     ],
     "summary": "",
     "kind": "news"
@@ -14885,352 +15221,6 @@
       "不動産・市場",
       "開発・デベロッパー",
       "東建"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sX1Izb0hHVF9OY2cxLXUyeDdwSC1FUXJLVzRseTliYmtoOWVubjBYRVFKeEhXaHo3aGxSekI4Z1hkbFFUQ3czeHRjWS1TMlA4dDA0SXlSbWduUldyOUMwdWtkSWotaDlDRVE?oc=5",
-    "title": "【Flask】Pythonを使ったWebアプリケーション開発の基本を学ぶ！12/1（火）～ 「Pythonで学ぶ Flask入門講座（全4回）」（無料・オンライン）",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sX1Izb0hHVF9OY2cxLXUyeDdwSC1FUXJLVzRseTliYmtoOWVubjBYRVFKeEhXaHo3aGxSekI4Z1hkbFFUQ3czeHRjWS1TMlA4dDA0SXlSbWduUldyOUMwdWtkSWotaDlDRVE?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-11-12T11:00:01.000Z",
-    "tags": [
-      "三菱",
-      "開発・デベロッパー"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16VnRIcW9lNXFsTUMzNkZoZTgxc1BjdVQ1WjZlZVEzMWJjSFlOZlhRYmlxeUJ4ZW1sUjBCQzZLTDFPdWxlWGhHSDQyRkZucmFNWWNyQjdMQlZKUnlkR09YbGczcnJ0R0w3TlVsLQ?oc=5",
-    "title": "京都に延べ16万m2の物流施設着工、三井不動産と日鉄興和不動産 Iと合わせ約24万m2：ロジスティクス",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16VnRIcW9lNXFsTUMzNkZoZTgxc1BjdVQ1WjZlZVEzMWJjSFlOZlhRYmlxeUJ4ZW1sUjBCQzZLTDFPdWxlWGhHSDQyRkZucmFNWWNyQjdMQlZKUnlkR09YbGczcnJ0R0w3TlVsLQ?oc=5",
-    "source": "ITmedia",
-    "date": "2026-11-12T11:00:00.000Z",
-    "tags": [
-      "不動産・市場",
-      "開発・デベロッパー",
-      "建設",
-      "三井",
-      "日鉄"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtck9KOUxWTi1sV3VZZTlYcDBPNC02bDlQYVJNR3Rma1FaTFFaQVk0eUp3N0xYckx5aE9tb0tMbFlxUk1LSXpPZGJHTktHQ2JnWWR3?oc=5",
-    "title": "矢作建---中間期は土木工事が11.5%増、自己資本比率は58.0%に上昇",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtck9KOUxWTi1sV3VZZTlYcDBPNC02bDlQYVJNR3Rma1FaTFFaQVk0eUp3N0xYckx5aE9tb0tMbFlxUk1LSXpPZGJHTktHQ2JnWWR3?oc=5",
-    "source": "ダイヤモンド・オンライン",
-    "date": "2026-11-12T10:44:43.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcjBUZ1JLaXlxc09FYzQ1ZWhXdEI1VklfaG5DR3lXNENqUWVPdnpJQlBwci1vYS1NbTljaXdVbDVaTjgyZ05mb19SRC1INXBJNmdURkFndEQwbmZ1Wm9hSENXOW5uZXJzbkhibE5SckJ4UXVQVzB6TEVtdnZkdWQzNEYtZ3N5U2s?oc=5",
-    "title": "【決算速報】明和地所---27年3月期2Qは減益、経常利益は8.9％減(フィスコ)",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcjBUZ1JLaXlxc09FYzQ1ZWhXdEI1VklfaG5DR3lXNENqUWVPdnpJQlBwci1vYS1NbTljaXdVbDVaTjgyZ05mb19SRC1INXBJNmdURkFndEQwbmZ1Wm9hSENXOW5uZXJzbkhibE5SckJ4UXVQVzB6TEVtdnZkdWQzNEYtZ3N5U2s?oc=5",
-    "source": "Yahoo!ファイナンス",
-    "date": "2026-11-12T10:19:56.000Z",
-    "tags": [
-      "開発・デベロッパー",
-      "明和地所"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53WnZRbWVweXEtNk9nMHNScVpsM3FwUTRTQnhYdWZlT3VZWmNGY3JQR25DbHV1RTB2Z0ltVmJwS2U4UnF4NmY0SEVkYTZkWWhxc2Rj?oc=5",
-    "title": "（まとめ）エヌビディアCEO解任懸念が重荷となり日経平均は429円安の60,819円で4日ぶり反落 - 市況概況",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53WnZRbWVweXEtNk9nMHNScVpsM3FwUTRTQnhYdWZlT3VZWmNGY3JQR25DbHV1RTB2Z0ltVmJwS2U4UnF4NmY0SEVkYTZkWWhxc2Rj?oc=5",
-    "source": "ダイヤモンド・オンライン",
-    "date": "2026-11-12T10:00:36.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://toyokeizai.net/articles/-/964634",
-    "title": "【消費税減税】単年度5兆円の財源は「十分やりくり可能」／石破氏､小渕氏…“造反退席”議員に今思うこと／野党の主張に感じる「矛盾」／物価高対策としての「妥当性」をどう考える？【政治の見方（小野寺五典）】 | ビジネス | 東洋経済オンライン",
-    "url": "https://toyokeizai.net/articles/-/964634?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "source": "東洋経済オンライン",
-    "date": "2026-11-12T10:00:00.000Z",
-    "tags": [
-      "住宅ローン"
-    ],
-    "summary": "政治ジャーナリストの青山和弘が、政党や各界の論客をゲストに招き、日本の政治を深掘りする「青山和弘の政治の見方」。今回のゲストは、自民党・税制調査会長で衆議院議員の小野寺五典氏（前編）です。【タイムテ…",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSVpXVk1Ma2VWQWstNnpidlZ6REY0cGwxbWoxZXBwczNIekNrXzJGc0plT3BsTkdMRnprMUdTQW9ObkRQYTRVM0lvNVVMb0lBZnlxR21rNFBEMkdMd1BZdHlSYTVrWF9XZXA4Wg?oc=5",
-    "title": "シンガポール株12日、3日ぶり小幅に反落 不動産株安が重荷",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSVpXVk1Ma2VWQWstNnpidlZ6REY0cGwxbWoxZXBwczNIekNrXzJGc0plT3BsTkdMRnprMUdTQW9ObkRQYTRVM0lvNVVMb0lBZnlxR21rNFBEMkdMd1BZdHlSYTVrWF9XZXA4Wg?oc=5",
-    "source": "日本経済新聞",
-    "date": "2026-11-12T09:41:57.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JXzJKMkFldzN2aTJfQjM1dGZEVUYydVBfa283R1JBRnJtRkNrZ3oyZ1lLOU45SHNjQjJWUEV0VUR3TVZ1SjZYR21adGZwNmtBeVg4?oc=5",
-    "title": "ケイアイスター不動産、2期連続の｢増配｣を発表して、配当利回り5.5％に！ 年間配当は2年で2.2倍に増加、2027年3月期は前期比52.5円増の｢1株あたり170円｣",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JXzJKMkFldzN2aTJfQjM1dGZEVUYydVBfa283R1JBRnJtRkNrZ3oyZ1lLOU45SHNjQjJWUEV0VUR3TVZ1SjZYR21adGZwNmtBeVg4?oc=5",
-    "source": "ダイヤモンド・オンライン",
-    "date": "2026-11-12T09:30:00.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rdV90cW9Qazc4RWNsbzdpTHphNWwwN25uUEFzNG1JSVE2a1BCU0pCNTNMRHVmY2pwS3ZhaF8wZmZBMUZuVGdkYnBUNElITEVIa19halZR?oc=5",
-    "title": "汚物で埋まった四畳半、子猫の死骸を拾い上げ…特殊清掃のプロが見た賃貸マンションの「地獄」",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rdV90cW9Qazc4RWNsbzdpTHphNWwwN25uUEFzNG1JSVE2a1BCU0pCNTNMRHVmY2pwS3ZhaF8wZmZBMUZuVGdkYnBUNElITEVIa19halZR?oc=5",
-    "source": "rakumachi.jp",
-    "date": "2026-11-12T09:00:19.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PMnRVbEJuTVJQQl9KWGZiNTNhM0ZQRTlvQVMwMVczblZucEhLMWc5a1lhQW1SNDd2QzczTmJ6V1gtUHhSSFJYcVNBQXRKMVFyQXhmTklTQ3o0UHhWemJlWmFMb2NxYmdaVWc?oc=5",
-    "title": "赤ちゃんの「いつもの寝床」をどこへでも。SNS総再生数340万回超、現役ママ×助産師開発のベッドインベッド「ハグネスト」に新色グレーが11月12日登場【GOKUMIN】",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PMnRVbEJuTVJQQl9KWGZiNTNhM0ZQRTlvQVMwMVczblZucEhLMWc5a1lhQW1SNDd2QzczTmJ6V1gtUHhSSFJYcVNBQXRKMVFyQXhmTklTQ3o0UHhWemJlWmFMb2NxYmdaVWc?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-11-12T09:00:01.000Z",
-    "tags": [
-      "三菱",
-      "開発・デベロッパー"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sMVhQOGpIV3VBOF9WTFlHbTM4NlhBc056RTFuaGZfT00tOEFzUkxNdU1pLTd3TjdkR0t1VmxhMGZZcm82Yy1PcVlHeU94NWF6cVJJbWVyTGlKR053MWc5aTAteFdPWkRKTmc?oc=5",
-    "title": "人気YouTuber「のーわん」の公式グッズを販売するECサイト「のーわんオフィシャルショップ」が11月12日（木）18時にグランドオープン！",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sMVhQOGpIV3VBOF9WTFlHbTM4NlhBc056RTFuaGZfT00tOEFzUkxNdU1pLTd3TjdkR0t1VmxhMGZZcm82Yy1PcVlHeU94NWF6cVJJbWVyTGlKR053MWc5aTAteFdPWkRKTmc?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-11-12T09:00:01.000Z",
-    "tags": [
-      "住友",
-      "開発・デベロッパー"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1eU5pVC1uQWtmSlNBUTVuMlk2N1ZXb25QeVJNOFJ6RnlZUkFpY3c2QmhzWU9DelVPYjZ1eFF6MlVPT082cXFNeWVrUGFVQ2F4LXlnbVh0LXZjVHp1aXVLajJBbmpTeWlJN0E?oc=5",
-    "title": "『クレイヴ・サーガ 神絆の導師』ユーザー協力型イベント「天使塔覇戦」開催！イベント連動ガチャや期間限定パックも販売開始！",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1eU5pVC1uQWtmSlNBUTVuMlk2N1ZXb25QeVJNOFJ6RnlZUkFpY3c2QmhzWU9DelVPYjZ1eFF6MlVPT082cXFNeWVrUGFVQ2F4LXlnbVh0LXZjVHp1aXVLajJBbmpTeWlJN0E?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-11-12T09:00:01.000Z",
-    "tags": [
-      "住友",
-      "開発・デベロッパー"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXUkhSZEtqSXNmQzBpcDkydzNfNXNNby16ZWkzWHV6R2NFY2lRZnFIVF84OHd4RlR6RUdabUlpWXI5aXN1Wm0tMUlzSW1vWmhvTG9TWmtyVTljUQ?oc=5",
-    "title": "【実践大家コラム】不動産投資における目標設定。危険だと感じるときがあります。",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXUkhSZEtqSXNmQzBpcDkydzNfNXNNby16ZWkzWHV6R2NFY2lRZnFIVF84OHd4RlR6RUdabUlpWXI5aXN1Wm0tMUlzSW1vWmhvTG9TWmtyVTljUQ?oc=5",
-    "source": "楽待",
-    "date": "2026-11-12T08:40:54.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FdHprYlVPeDFjazZVak85UEZ4R0NWN2xuN00xbVJJVEJKVk8wZHNZN1lNOWdWM2d2dzEtNDR5dXg0ZUdrV2VMVHBiWVpDZ0ZkSkc1bUlJU1RpRzZjeGxHSlA4aHVXQlE5WXpSVw?oc=5",
-    "title": "外為17時 円相場、4日続落 159円台後半 米金利上昇で",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FdHprYlVPeDFjazZVak85UEZ4R0NWN2xuN00xbVJJVEJKVk8wZHNZN1lNOWdWM2d2dzEtNDR5dXg0ZUdrV2VMVHBiWVpDZ0ZkSkc1bUlJU1RpRzZjeGxHSlA4aHVXQlE5WXpSVw?oc=5",
-    "source": "日本経済新聞",
-    "date": "2026-11-12T08:27:44.000Z",
-    "tags": [
-      "金利・日銀"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BRHRWQTRfb1hGd2xwb01BcFJ1Q3JoR3F3MFY3aUhsc09iUnYwZGxmbzM5VlczNVF4b2VwUU5WUU1CaGdheFNjZVFBZ3U2ZmlKZFFfZg?oc=5",
-    "title": "日本GLP／「ALFALINK東京昭島」の2棟目・25.5万m2を着工、最上階に事務所集め共創促す",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BRHRWQTRfb1hGd2xwb01BcFJ1Q3JoR3F3MFY3aUhsc09iUnYwZGxmbzM5VlczNVF4b2VwUU5WUU1CaGdheFNjZVFBZ3U2ZmlKZFFfZg?oc=5",
-    "source": "物流ニュースのLNEWS",
-    "date": "2026-11-12T08:16:19.000Z",
-    "tags": [
-      "開発・デベロッパー",
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GY1NOcVdSemRiTzNGQjdVTEJRc1ludzY1ZVVjOWE0MTBicF9wR3VjS0FZdl9LVHhrd3k5OWtwdE1hX3BKbldfWDJhWHBySktE?oc=5",
-    "title": "横浜市青葉区でワコール社宅の土地を取得 津久見建設",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GY1NOcVdSemRiTzNGQjdVTEJRc1ludzY1ZVVjOWE0MTBicF9wR3VjS0FZdl9LVHhrd3k5OWtwdE1hX3BKbldfWDJhWHBySktE?oc=5",
-    "source": "住宅新報",
-    "date": "2026-11-12T08:15:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdlF6bnJ2MEhuR1pwX3FFSnBIcTR1bHZxekpEYU5WTU9aR1p3S2VqNUdKUldwbDkxUTlOQnF3eHJCZlI0ODlQY0s3bGNCNjVOSHc?oc=5",
-    "title": "渋谷の都市価値向上へ、東急不動産と渋谷区が国際都市戦略で連携協定を締結",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdlF6bnJ2MEhuR1pwX3FFSnBIcTR1bHZxekpEYU5WTU9aR1p3S2VqNUdKUldwbDkxUTlOQnF3eHJCZlI0ODlQY0s3bGNCNjVOSHc?oc=5",
-    "source": "リヴプラス",
-    "date": "2026-11-12T08:07:24.000Z",
-    "tags": [
-      "不動産・市場",
-      "開発・デベロッパー",
-      "東急"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OM2Q1U090R3VEM0NZSndhUkd1TjFma0FBWjhGWExvckw0RG5FTWQxRkstRVFDUHM5Q3JieGhmT1BuM2pJUTMzUWI4MDh4MVBxRzBKc1BvQW04VkN3RTJoZFNNeS1kWXRmZWc?oc=5",
-    "title": "埼玉県川越市からJリーグを目指す「COEDO KAWAGOE F.C」、株式会社オオゼキコーポレーションと2026シーズンのサポートパートナー契約を締結",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OM2Q1U090R3VEM0NZSndhUkd1TjFma0FBWjhGWExvckw0RG5FTWQxRkstRVFDUHM5Q3JieGhmT1BuM2pJUTMzUWI4MDh4MVBxRzBKc1BvQW04VkN3RTJoZFNNeS1kWXRmZWc?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-11-12T08:00:01.000Z",
-    "tags": [
-      "大和",
-      "開発・デベロッパー",
-      "積水"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5N2FrTjZEWDBjcWo2MmprZ3Q3c25FRk02YURvMTRWam5kWkFwc0VZWFZId0Z5SGVFc0V3UGtuOTVoQXBCaG8xMTM2YXZOMS0t?oc=5",
-    "title": "杉並区和泉の賃貸マンションを取得 ジェイ・ワン・プランニング",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5N2FrTjZEWDBjcWo2MmprZ3Q3c25FRk02YURvMTRWam5kWkFwc0VZWFZId0Z5SGVFc0V3UGtuOTVoQXBCaG8xMTM2YXZOMS0t?oc=5",
-    "source": "住宅新報",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlk1a2x1VXZPcEdoWkdrSUl0U3E0QnlMRS1CcVdUMEt4QWxZdmxOYkJkSDRkN2dnV2NyeEIwV3Rmb01NRVhvR29QN3hib3dydmh6dDhKSU9zT3pjM0ExX0tpOUhDdkNEblZwQUZaN1V1SVAwT3hla0hTM3JHeG05UQ?oc=5",
-    "title": "画像・写真：ビール、１０月は販売２割増 減税追い風：時事ドットコム",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlk1a2x1VXZPcEdoWkdrSUl0U3E0QnlMRS1CcVdUMEt4QWxZdmxOYkJkSDRkN2dnV2NyeEIwV3Rmb01NRVhvR29QN3hib3dydmh6dDhKSU9zT3pjM0ExX0tpOUhDdkNEblZwQUZaN1V1SVAwT3hla0hTM3JHeG05UQ?oc=5",
-    "source": "時事ドットコム",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "住宅ローン"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2dkpjVG9icEF2V3FhNnlBb2V0aklZWk8wNlUzakl4d1lRT2lMZGpIN2txY3RjWG43SFMxak9HbUw2LTdYUjdqeUYwTHJRdlk3YnJnRXRXTUhyU2NZWklJQnlSUQ?oc=5",
-    "title": "消費減税控え、食料品アピール 来年の福袋、ヒツジ体験も―大手百貨店",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2dkpjVG9icEF2V3FhNnlBb2V0aklZWk8wNlUzakl4d1lRT2lMZGpIN2txY3RjWG43SFMxak9HbUw2LTdYUjdqeUYwTHJRdlk3YnJnRXRXTUhyU2NZWklJQnlSUQ?oc=5",
-    "source": "時事ドットコム",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "住宅ローン"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xMG00RzdWTHcyVUpfSzJucncyR19DRU54ZXRKb0hrYXRIM0o4QWc3aTBObTJFaE1rc25iNmJPWHRkc192OUoyMFV0TFBNYTI1LWVXRkFtXzBkYXVUbnIyUF9sM1NxVHot?oc=5",
-    "title": "渋谷区、東急不動産及びRSホールディングスと連携協定を締結",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xMG00RzdWTHcyVUpfSzJucncyR19DRU54ZXRKb0hrYXRIM0o4QWc3aTBObTJFaE1rc25iNmJPWHRkc192OUoyMFV0TFBNYTI1LWVXRkFtXzBkYXVUbnIyUF9sM1NxVHot?oc=5",
-    "source": "ニコニコニュース",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "不動産・市場",
-      "開発・デベロッパー",
-      "東急"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHNEZlVaQlFTM21SS19ZeWNFRzFHaFlpUlFVeWtxbFl3RFczRk56bDBPWUJQdERSUzgtM0FyY0p4U3JjVkxCSmZzaHpZZ3dnRzRjWW9mSXk5am12SWJQTWYtT1ZNQXFuLWlOY0FhQ3lKaEJRNzZyZjI0VXVZV0dtYUx3?oc=5",
-    "title": "１０月の企業物価、７．１％上昇 原油価格上昇で伸び拡大―日銀",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHNEZlVaQlFTM21SS19ZeWNFRzFHaFlpUlFVeWtxbFl3RFczRk56bDBPWUJQdERSUzgtM0FyY0p4U3JjVkxCSmZzaHpZZ3dnRzRjWW9mSXk5am12SWJQTWYtT1ZNQXFuLWlOY0FhQ3lKaEJRNzZyZjI0VXVZV0dtYUx3?oc=5",
-    "source": "時事ドットコム",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "金利・日銀"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WRWNRM21UdGQ0XzBQN0RhUUt2Y0pwdmd2dXBaaTJGUHktald3b0xRLUQ4UUVHMzlyOFo0SXEteTBDcndQVGVDZ1FQZEYwaF9Mb09saW5FbUdDeGJXZ3BGOEwxLVJpbWM?oc=5",
-    "title": "野村不動産、商業施設「ソコラ」や飲食ビル「GEMS（ジェムズ）」などの共通アプリ",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WRWNRM21UdGQ0XzBQN0RhUUt2Y0pwdmd2dXBaaTJGUHktald3b0xRLUQ4UUVHMzlyOFo0SXEteTBDcndQVGVDZ1FQZEYwaF9Mb09saW5FbUdDeGJXZ3BGOEwxLVJpbWM?oc=5",
-    "source": "横浜日吉新聞",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "不動産・市場",
-      "開発・デベロッパー",
-      "野村"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9udFE1a0ZfYk0zQm1HcUt3RUV4MVN4bGxFMzRmQ0lXbF9BYV96a292LUZxWnhWSmNzM01LN0daeUlxSUpUenkzWloxTEsteTNEUWpKU0hzNkVBQWlCemIw?oc=5",
-    "title": "【東京建物 FY2026 Q3 決算説明会】営業利益22%増で中計目標を1年前倒し達成へ、投資家向け物件売却が牽引",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9udFE1a0ZfYk0zQm1HcUt3RUV4MVN4bGxFMzRmQ0lXbF9BYV96a292LUZxWnhWSmNzM01LN0daeUlxSUpUenkzWloxTEsteTNEUWpKU0hzNkVBQWlCemIw?oc=5",
-    "source": "BigGo ファイナンス",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "開発・デベロッパー",
-      "東建"
-    ],
-    "summary": "",
-    "kind": "press"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ra0hUbHFweG8yZVBvVDNhbkNGS3J5TW1rWk13U2hGYVdKY0NVdGx5MUZZYk1EWkl3M0NNc2xpLW82T1hHc29lN09QMTZUWjhLa244cEhR?oc=5",
-    "title": "三井不レジ、東京・六本木に3.2万㎡のマンション 設計は清水建設",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ra0hUbHFweG8yZVBvVDNhbkNGS3J5TW1rWk13U2hGYVdKY0NVdGx5MUZZYk1EWkl3M0NNc2xpLW82T1hHc29lN09QMTZUWjhLa244cEhR?oc=5",
-    "source": "建設通信新聞Digital",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "不動産・市場",
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1paWVBVWRNZ2NWc3NIY3BMVmxYeFl3U2lTWm9xekN3R3MzRGZpNmEzT0pHVUpIU3N2b3pYcVFZM0hjTDRmODI5SklqSUlRYWxLRGc?oc=5",
-    "title": "野村不動産、飲食ビル「GEMS（ジェムズ）」や商業施設「ソコラ」などの共通アプリ",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1paWVBVWRNZ2NWc3NIY3BMVmxYeFl3U2lTWm9xekN3R3MzRGZpNmEzT0pHVUpIU3N2b3pYcVFZM0hjTDRmODI5SklqSUlRYWxLRGc?oc=5",
-    "source": "新横浜新聞（しんよこ新聞）",
-    "date": "2026-11-12T08:00:00.000Z",
-    "tags": [
-      "不動産・市場",
-      "開発・デベロッパー",
-      "野村"
     ],
     "summary": "",
     "kind": "press"
