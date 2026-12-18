@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.businessinsider.jp/article/2612-boj-rate-hike-j-reit-investment/",
+    "title": "日銀が1.5％に利上げ。金利上昇でもJ-REITに投資妙味はあるのか？",
+    "url": "https://www.businessinsider.jp/article/2612-boj-rate-hike-j-reit-investment/",
+    "source": "BUSINESS INSIDER JAPAN",
+    "date": "2026-12-18T08:30:00.000Z",
+    "tags": [
+      "金利・日銀"
+    ],
+    "summary": "日銀が政策金利を1.5%へ引き上げたことで長期金利が上昇し、東証REIT指数が低迷しています。今後の投資妙味は、インフレ率を上回る実質賃料の底打ちが金利上昇の逆風を相殺できるかに左右されます。",
+    "kind": "news"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VNG43c3N1N3k3aHkwdmZ3eGF1cC1XYVVmNlF5N21wUjdFY1QxMlozLXdlUFAwWUd3TUNzVTBiLWpFZ3pJZWJpNWpZbmJWOXdjdllN?oc=5",
     "title": "（朝）米国市場は3指数揃って上昇 半導体などAI関連株の割安感が意識され買いが優勢の展開 - 市況概況",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VNG43c3N1N3k3aHkwdmZ3eGF1cC1XYVVmNlF5N21wUjdFY1QxMlozLXdlUFAwWUd3TUNzVTBiLWpFZ3pJZWJpNWpZbmJWOXdjdllN?oc=5",
@@ -120,6 +132,103 @@
       "建設"
     ],
     "summary": "西日本高速道路会社は１６日、新名神高速道路の未開通２区間（計約３６キロ）について、１２月時点の工事進捗と今後の見通しを明らかにした。両区間では土工、トンネル、橋梁の各工事を進めている。八幡京田辺ＪＣＴ・ＩＣ～高槻ＪＣＴ […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191874",
+    "title": "大阪府河内長野市／温泉宿泊施設「河内長野荘」の土地・建物売却を検討",
+    "url": "https://www.decn.co.jp/?p=191874",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "大阪府河内長野市は、温泉宿泊施設「河内長野荘」（末広町）の土地・建物の一体的な売却を検討している。宿泊機能を１０年間継続することを条件に、民間事業者の活用意向を把握する市場調査を開始。２０２７年１月１５日まで参加を受け […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191882",
+    "title": "四国整備局松山河川国道／道路網整備計画検討／長大に",
+    "url": "https://www.decn.co.jp/?p=191882",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "四国地方整備局松山河川国道事務所は１４日、「令和８－９年度松山管内道路網整備計画検討外業務」の簡易公募型プロポーザルで長大を委託先に決めた。業務内容は松山外環状道路の地域意見聴取、高知松山自動車道の整備検討など。履行期 […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191889",
+    "title": "四国整備局松山河川国道／松山外環状道路環境調査／オリコンサルに",
+    "url": "https://www.decn.co.jp/?p=191889",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "四国地方整備局松山河川国道事務所は１６日、「令和８－９年度松山外環状道路環境調査業務」の簡易公募型プロポーザルでオリエンタルコンサルタンツを委託先に決めた。北吉田町～平田町間の計画段階配慮書（案）作成や猛禽類繁殖状況調 […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191894",
+    "title": "兵庫県小野市／浄谷黒川丘陵地の産業用地整備／２７年度第１四半期に開発事業者公募",
+    "url": "https://www.decn.co.jp/?p=191894",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "兵庫県小野市は、民間活力による浄谷黒川丘陵地の産業用地整備に向けて、２０２７年度第１四半期に開発事業者を公募する方針だ。約６５ヘクタールの市有地を活用し、官民連携による造成や企業誘致を進める。開発区域を全体２期に分け、 […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191896",
+    "title": "宮崎市／遊休地への企業誘致、売却支援業務プロポ公告",
+    "url": "https://www.decn.co.jp/?p=191896",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "宮崎市は「宮崎市内の遊休地への企業誘致に係る売却支援業務」の公募型プロポーザルを公告した。参加申込書の提出期限は２０２７年１月４日。同１月１２日まで企画提案書を受け付け書類審査を行った後、同１月２０日ごろに選定結果を公 […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191897",
+    "title": "兵庫県／総合事業等審査会／中央こども家庭センターなど２件審議、着手・継続は妥当",
+    "url": "https://www.decn.co.jp/?p=191897",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "兵庫県は１７日、総合事業等審査会（会長・田端和彦兵庫大学教授）を開き、「中央こども家庭センター移転整備事業」の新規案件１件、「ひょうごパラスポーツ拠点整備事業」の継続案件１件を審議した。それぞれ新規着手と事業継続は妥当 […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191898",
+    "title": "サンケイビルら／熊本県大津町でハイアットホテル計画／２８年着工目指す",
+    "url": "https://www.decn.co.jp/?p=191898",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "開発・デベロッパー",
+      "建設"
+    ],
+    "summary": "サンケイビルと長谷工不動産、ハイアットホテルズコーポレーションは熊本県大津町で推進する大規模複合開発プロジェクト「Ｇｒａｎｄ’Ｘ大津熊本」で、中長期滞在ホテル「ハイアットハウス熊本大津」の建設工事に着手する。規模はＳ造 […]",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.decn.co.jp/?p=191900",
+    "title": "兵庫県／生田警察署解体撤去・庁舎棟建築（神戸市中央区）／大豊建設ＪＶに",
+    "url": "https://www.decn.co.jp/?p=191900",
+    "source": "日刊建設工業新聞（工事・計画）",
+    "date": "2026-12-17T21:00:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "兵庫県は８日、「兵庫県生田警察署解体撤去及び庁舎棟建築工事」の一般競争入札（ＷＴＯ対象）を開札し、落札者を５３億４５００万円（税抜き）の大豊建設・徳倉建設・但南建設ＪＶに決めた。県警察生田警察署（神戸市中央区中山手通２ […]",
     "kind": "news"
   },
   {
@@ -1522,6 +1631,57 @@
     "kind": "news"
   },
   {
+    "id": "https://www.kensetsunews.com/archives/1323332",
+    "title": "「The Carlyle」が日本初進出/京橋三丁目東地区再開発ホテル/東京建物",
+    "url": "https://www.kensetsunews.com/archives/1323332",
+    "source": "建設通信新聞Digital（関東・甲信越）",
+    "date": "2026-12-16T19:55:00.000Z",
+    "tags": [
+      "開発・デベロッパー",
+      "東建",
+      "建設"
+    ],
+    "summary": "東京建物は１２月１６日、東京都中央区で進めている「京橋三丁目東地区第一種市街地再開発事業」で、ウル…",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.kensetsunews.com/archives/1323347",
+    "title": "つくば市にDC10万平米/27年5月から順次着工/グッドマンジャパンつくば",
+    "url": "https://www.kensetsunews.com/archives/1323347",
+    "source": "建設通信新聞Digital（関東・甲信越）",
+    "date": "2026-12-16T19:55:00.000Z",
+    "tags": [
+      "開発・デベロッパー",
+      "建設"
+    ],
+    "summary": "グッドマンジャパンつくば特定目的会社は、茨城県つくば市の高エネルギー加速器研究機構南側未利用地の約…",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.kensetsunews.com/archives/1323276",
+    "title": "件数増も金額減/インフレスライド過去最高1164件/国交省の25年度直轄工事契約",
+    "url": "https://www.kensetsunews.com/archives/1323276",
+    "source": "建設通信新聞Digital（行政）",
+    "date": "2026-12-16T19:55:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "国土交通省は１６日、直轄工事等契約関係資料の最新版を公表した。２０２５年度の直轄工事の契約実績は、…",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.kensetsunews.com/archives/1323288",
+    "title": "価値継承へ相談窓口/建築文化センターで方向性/文化庁",
+    "url": "https://www.kensetsunews.com/archives/1323288",
+    "source": "建設通信新聞Digital（行政）",
+    "date": "2026-12-16T19:55:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "文化庁は、建築文化振興の拠点として設置を目指す「建築文化センター（仮称）」の方向性をまとめた。建築…",
+    "kind": "news"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHb2trTnRzc2xqMmc0YXczbjFXNlR4N3VvV2ZGQnhUcXFPWTBpV1hrbXJfdzRPNzN3RllNN2h2VlJDRkp1eG9WQ3I0ZVF1RUpYdTBHSnlIUkwyeUpNNDUtWGRpWnotNXppbmNSSA?oc=5",
     "title": "東京23区で賃貸難民？ ワンルーム激減、3LDKは一部狭小化",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHb2trTnRzc2xqMmc0YXczbjFXNlR4N3VvV2ZGQnhUcXFPWTBpV1hrbXJfdzRPNzN3RllNN2h2VlJDRkp1eG9WQ3I0ZVF1RUpYdTBHSnlIUkwyeUpNNDUtWGRpWnotNXppbmNSSA?oc=5",
@@ -2740,6 +2900,18 @@
       "建設"
     ],
     "summary": "国土交通省は１５日、２０２７年度技術検定の試験日程を公表した。１級第１次検定のうち、土木は３月２３…",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.kensetsunews.com/archives/1322620",
+    "title": "黒沢建設/緊張圧着の展開強化/研究でコスト優位性確認",
+    "url": "https://www.kensetsunews.com/archives/1322620",
+    "source": "建設通信新聞Digital（企業）",
+    "date": "2026-12-15T19:55:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "黒沢建設は、独自の耐震工法「ＰＣ圧着関節工法」の事業展開を強化する。設計耐用年数が２００年を超える…",
     "kind": "news"
   },
   {
@@ -3999,6 +4171,18 @@
     "kind": "news"
   },
   {
+    "id": "https://www.kensetsunews.com/archives/1322102",
+    "title": "“重機の旅”カレンダーを作成/寿建設",
+    "url": "https://www.kensetsunews.com/archives/1322102",
+    "source": "建設通信新聞Digital（企業）",
+    "date": "2026-12-14T19:55:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "寿建設（福島市、森崎達之助社長）は、２０２７年版“重機の旅”カレンダーを作成した。先着順で無料配布…",
+    "kind": "news"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Uk1Tcy1Tc2tXOUNOMWxKdDkxTU9TVF9jaDZwZHd2NHE1bkVIU1Q3RnN3XzhwY3BOZG9wb3B3dzQyczRaLU11N3dnX3U?oc=5",
     "title": "「低金利時代の財政運営はもはや通用しない」ブランシャールMIT名誉教授に聞く、先進国で特に不安視される日・米・仏の財政の問題点",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Uk1Tcy1Tc2tXOUNOMWxKdDkxTU9TVF9jaDZwZHd2NHE1bkVIU1Q3RnN3XzhwY3BOZG9wb3B3dzQyczRaLU11N3dnX3U?oc=5",
@@ -5153,6 +5337,18 @@
       "建設"
     ],
     "summary": "東京都都市整備局は、多摩都市モノレール延伸部の（仮称）No.３駅と、（仮称）No.６駅の駅舎デザイ…",
+    "kind": "news"
+  },
+  {
+    "id": "https://www.kensetsunews.com/archives/1321637",
+    "title": "アルソシア建設と海外展開検討/前田道路",
+    "url": "https://www.kensetsunews.com/archives/1321637",
+    "source": "建設通信新聞Digital（企業）",
+    "date": "2026-12-13T19:55:00.000Z",
+    "tags": [
+      "建設"
+    ],
+    "summary": "前田道路は現在実施していない海外事業を検討している。富安敏明社長が１０日、東京都中央区の東京証券取…",
     "kind": "news"
   },
   {
@@ -15021,200 +15217,5 @@
     ],
     "summary": "",
     "kind": "news"
-  },
-  {
-    "id": "https://www.decn.co.jp/?p=190047",
-    "title": "熊本銀行ら／熊本市にくまぎん本部ビル／２７年７月着工／施工は清水建設ＪＶ",
-    "url": "https://www.decn.co.jp/?p=190047",
-    "source": "日刊建設工業新聞（工事・計画）",
-    "date": "2026-12-02T21:00:00.000Z",
-    "tags": [
-      "開発・デベロッパー",
-      "建設"
-    ],
-    "summary": "熊本銀行とふくおかフィナンシャルグループは熊本市中央区山崎町に同行の本店機能と花畑、中央、西山中学前支店を集約する「くまぎん本部ビル（正式名称・ＦＦＧ熊本本社ビル）」を建設すると発表した。２０２７年７月ごろに着工し２９ […]",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQeWJCNjlna1kxUnNUczY2UFJCemtzay1QWjhmemJoMGVVSERrWEhJZ1ZIaldfdXcwYndtd3M4OFZveUE4YjlRR2pZNlEzbEdwMDM3NFA3bnpoRlBsd0I2RWV2OFZCdl9lLWNn?oc=5",
-    "title": "伸斉グループ初のオール顔認証マンション(R) DXYZの顔認証IDプラットフォーム「FreeiD」を新築女性限定賃貸マンション「（仮称）須玖南マンション」に導入",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQeWJCNjlna1kxUnNUczY2UFJCemtzay1QWjhmemJoMGVVSERrWEhJZ1ZIaldfdXcwYndtd3M4OFZveUE4YjlRR2pZNlEzbEdwMDM3NFA3bnpoRlBsd0I2RWV2OFZCdl9lLWNn?oc=5",
-    "source": "時事ドットコム",
-    "date": "2026-12-02T20:40:00.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40d2FEZWV2cjlpc0RiRkFVdTJMY3JNcklnNU0tS3pqREgwY1JYYmVwZmhkdDRGMHpiVU5MdTZaeHBSVF9uNFIwdWxiNmVfYy02aHc?oc=5",
-    "title": "「商品券だけもらって帰るよ。断る自信はあるし」不動産投資セミナーに行きたがる友人に、現役大家CFPが「お前は買うよ」と即答。説得力しかない〈十数年前の出来事〉｜資産形成ゴールドオンライン",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40d2FEZWV2cjlpc0RiRkFVdTJMY3JNcklnNU0tS3pqREgwY1JYYmVwZmhkdDRGMHpiVU5MdTZaeHBSVF9uNFIwdWxiNmVfYy02aHc?oc=5",
-    "source": "ゴールドオンライン",
-    "date": "2026-12-02T20:00:00.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpaDhfd2xoN3ZHdFlGT1h5RFVoNms1Y0pxS0lLa2xkQnpIeWhpVmJkeEttRGZHY2J4Wm5LZWpDc2gzRi1RNVNnckxPS3RkazNIdEgtYnF3MWswZW02QlVoX2VtWmpzYzA?oc=5",
-    "title": "ゲームコントローラーで法面吹き付けを遠隔操作、日特建設が現場適用",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpaDhfd2xoN3ZHdFlGT1h5RFVoNms1Y0pxS0lLa2xkQnpIeWhpVmJkeEttRGZHY2J4Wm5LZWpDc2gzRi1RNVNnckxPS3RkazNIdEgtYnF3MWswZW02QlVoX2VtWmpzYzA?oc=5",
-    "source": "日経クロステック",
-    "date": "2026-12-02T20:00:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5d3FaOEVGelVIOFp5NG90bi1wWGg2UEFyQXNGWi13WkM1MTJvYmRHTVZadXdPeW5JdldlQ29EU2c2QUtTcEhDcEVBWURnNWRRbl9TdjlVa19hWU1wbE1DR0JndG05LUt1STFzaw?oc=5",
-    "title": "韓国・現代建設、作業員の退勤後にロボットが資材運搬…ソウルの現場で実証",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5d3FaOEVGelVIOFp5NG90bi1wWGg2UEFyQXNGWi13WkM1MTJvYmRHTVZadXdPeW5JdldlQ29EU2c2QUtTcEhDcEVBWURnNWRRbl9TdjlVa19hWU1wbE1DR0JndG05LUt1STFzaw?oc=5",
-    "source": "日経クロステック",
-    "date": "2026-12-02T20:00:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WeUNWWThfclJRY1NYQTlmbEs3Qm83NnE1NXNYT2ZGZnZvaEFNb29VMXJwLWtNZnpOWlJCbF9PZDR0TzNuQXpmQTJSYkgtQnlIZjh5S2hPNzhTeWpsTmdjRWliY1FlQkk?oc=5",
-    "title": "北海道新幹線工事の生コン試験不正、打設後の品質に問題なし 鉄建建設",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WeUNWWThfclJRY1NYQTlmbEs3Qm83NnE1NXNYT2ZGZnZvaEFNb29VMXJwLWtNZnpOWlJCbF9PZDR0TzNuQXpmQTJSYkgtQnlIZjh5S2hPNzhTeWpsTmdjRWliY1FlQkk?oc=5",
-    "source": "日経クロステック",
-    "date": "2026-12-02T20:00:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EY1p1c2dnMzNUN21wQ0J4bndxMkhIRm40Um1CX3ZxTWExMk5SZkpPUXl5eFhjNHlsWFdBc201OXZYNUJTcERvbkpqQTg?oc=5",
-    "title": "「億ションが数千万円値下げ」でも不動産価格は下がっていない？2027年に起きる3つの異変",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EY1p1c2dnMzNUN21wQ0J4bndxMkhIRm40Um1CX3ZxTWExMk5SZkpPUXl5eFhjNHlsWFdBc201OXZYNUJTcERvbkpqQTg?oc=5",
-    "source": "ダイヤモンド・オンライン",
-    "date": "2026-12-02T20:00:00.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uekhsWUhiNjlabm0ybW9JVkhSM2VvZUt6QndZT2xYVVZtbV83cVNETF8wR1hyNVpwck1IUDdnbWNyNGhmSHpIeHVCMFdFZGZUeEFiTEZfUXYwWDg?oc=5",
-    "title": "利回り低下の都心マンションから「アジア新興国不動産」へ…「青田買い」のリスクを避ける3つの選定基準",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uekhsWUhiNjlabm0ybW9JVkhSM2VvZUt6QndZT2xYVVZtbV83cVNETF8wR1hyNVpwck1IUDdnbWNyNGhmSHpIeHVCMFdFZGZUeEFiTEZfUXYwWDg?oc=5",
-    "source": "ゴールドオンライン",
-    "date": "2026-12-02T20:00:00.000Z",
-    "tags": [
-      "不動産・市場"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fUUdfTmFlZjNzZDVzWnMxVTN4ZERqWURXeXlqc3V4NGR1MHpvSzFpamo2VHZKc19zWGVQSnZhUFpRMkRsTEZoaHhFUHpNeWdfMVJQN2t0ckJFUE94N1ZubnBwdmJCdXM?oc=5",
-    "title": "鋼材133本をボルト未接合のまま埋める、アルソシア建設のトンネル支保工",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fUUdfTmFlZjNzZDVzWnMxVTN4ZERqWURXeXlqc3V4NGR1MHpvSzFpamo2VHZKc19zWGVQSnZhUFpRMkRsTEZoaHhFUHpNeWdfMVJQN2t0ckJFUE94N1ZubnBwdmJCdXM?oc=5",
-    "source": "日経クロステック",
-    "date": "2026-12-02T20:00:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "",
-    "kind": "news"
-  },
-  {
-    "id": "https://www.kensetsunews.com/archives/1317541",
-    "title": "東京科学大WTO/1月7日まで受付/大岡山基幹・環境整備",
-    "url": "https://www.kensetsunews.com/archives/1317541",
-    "source": "建設通信新聞Digital（関東・甲信越）",
-    "date": "2026-12-02T19:55:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "東京科学大学は、ＷＴＯ対象となる「東京科学大学（大岡山）基幹・環境整備（特高受変電設備等）工事」の…",
-    "kind": "news"
-  },
-  {
-    "id": "https://www.kensetsunews.com/archives/1317559",
-    "title": "栃木県/28年度下期から短期課程/インフラトレーニングC基本計画案新たな施設確保も",
-    "url": "https://www.kensetsunews.com/archives/1317559",
-    "source": "建設通信新聞Digital（関東・甲信越）",
-    "date": "2026-12-02T19:55:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "栃木県は、「栃木県建設産業における担い手の確保・育成に係る基本計画策定検討委員会（第３回）」を開き…",
-    "kind": "news"
-  },
-  {
-    "id": "https://www.kensetsunews.com/archives/1317482",
-    "title": "1年後に現場稼働を実現/ヒューマノイドで建機施工/西松建設×ドーナッツロボティクス",
-    "url": "https://www.kensetsunews.com/archives/1317482",
-    "source": "建設通信新聞Digital（企業）",
-    "date": "2026-12-02T19:55:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "西松建設は２日、フィジカルＡＩ（人工知能）を搭載した日本ブランドのヒューマノイドを開発するスタート…",
-    "kind": "news"
-  },
-  {
-    "id": "https://www.kensetsunews.com/archives/1317539",
-    "title": "六本木共同ビルを解体/ヤマシタで12月21日着工/KT六本木インベストメント",
-    "url": "https://www.kensetsunews.com/archives/1317539",
-    "source": "建設通信新聞Digital（関東・甲信越）",
-    "date": "2026-12-02T19:55:00.000Z",
-    "tags": [
-      "開発・デベロッパー",
-      "建設"
-    ],
-    "summary": "【六本木五丁目西再開発区域】 ＫＴ六本木インベストメント特定目的会社は、東京都港区で「六本木共同ビル…",
-    "kind": "news"
-  },
-  {
-    "id": "https://www.kensetsunews.com/archives/1317485",
-    "title": "フィジカルAI/産官学コンソーシアム発足/現場に役立つ技術実装",
-    "url": "https://www.kensetsunews.com/archives/1317485",
-    "source": "建設通信新聞Digital（行政）",
-    "date": "2026-12-02T19:55:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "建設現場へのフィジカルＡＩ（人工知能）の実装に向け、国土交通省を中心に産官学で構成する「建設分野の…",
-    "kind": "news"
-  },
-  {
-    "id": "https://www.kensetsunews.com/archives/1317488",
-    "title": "経営力ある産業像議論/成長サイクルへ基盤強化/国交省検討会",
-    "url": "https://www.kensetsunews.com/archives/1317488",
-    "source": "建設通信新聞Digital（行政）",
-    "date": "2026-12-02T19:55:00.000Z",
-    "tags": [
-      "建設"
-    ],
-    "summary": "国土交通省が設置した「持続的な成長産業としての建設業のあり方に関する検討会」は２日に第３回会合を開…",
-    "kind": "news"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KcTZyY1dYZHJURHd4cExrRzJZaWQ5Wk8yRFh1SmVMZjlhU1FDS00wSElNamdKNWNVSlhUZ3VBOVBFa3MteHdnWUx1T0VQM09zcFBjOEl6RWRCbXRGcTZ1a3hB?oc=5",
-    "title": "【調査】仙台市のオフィスビル賃料が下落、三菱地所リアル",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KcTZyY1dYZHJURHd4cExrRzJZaWQ5Wk8yRFh1SmVMZjlhU1FDS00wSElNamdKNWNVSlhUZ3VBOVBFa3MteHdnWUx1T0VQM09zcFBjOEl6RWRCbXRGcTZ1a3hB?oc=5",
-    "source": "日経不動産マーケット情報",
-    "date": "2026-12-02T18:25:13.000Z",
-    "tags": [
-      "開発・デベロッパー",
-      "三菱"
-    ],
-    "summary": "",
-    "kind": "press"
   }
 ]
