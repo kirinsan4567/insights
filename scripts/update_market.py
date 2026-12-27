@@ -24,6 +24,7 @@ MARKET = "data/market.csv"
 FX_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS"
 JGB_ALL = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv"
 JGB_CUR = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+BOJ_NOTE = "ドル円：日銀17時値（FRED未公表のため暫定）"
 
 
 def month_end_map_from_daily(df, date_col, val_col, ndigits):
@@ -33,7 +34,17 @@ def month_end_map_from_daily(df, date_col, val_col, ndigits):
     df = df.dropna(subset=[date_col, val_col])
     df["_ym"] = df[date_col].dt.to_period("M").astype(str)
     m = df.sort_values(date_col).groupby("_ym").tail(1)
-    return {k: round(float(v), ndigits) for k, v in zip(m["_ym"], m[val_col])}
+    out = {k: round(float(v), ndigits) for k, v in zip(m["_ym"], m[val_col])}
+    # 最新の月は、月末の値まで出そろっているときだけ使う。
+    # （FREDは週1回まとめて公表するので、月初には前月末の値がまだ無いことがある。
+    #   そのとき月の途中の値で上書きしないようにする。2026年11月にこの問題が起きた）
+    last_date = df[date_col].max()
+    last_ym = last_date.to_period("M")
+    month_end = last_ym.to_timestamp(how="end").normalize()
+    if (month_end - last_date.normalize()).days > 4:
+        out.pop(str(last_ym), None)
+        print(f"  {last_ym} は最終データ日が {last_date.date()} で月末まで出ていないため使わない")
+    return out
 
 
 def fetch_fx():
@@ -84,14 +95,20 @@ def main():
     i_jgb = next(j for j, x in enumerate(h) if "10年国債" in x)
     existing = {r[0].strip() for r in rows[1:] if r and r[0].strip()}
 
+    i_note = next(j for j, x in enumerate(h) if "備考" in x)
     changed = 0
     for r in rows[1:]:
         if not r or not r[0].strip():
             continue
         ym = r[0].strip()
-        if ym in fx and (len(r) <= i_fx or r[i_fx] != f"{fx[ym]:.2f}"):
+        r.extend([""] * (len(h) - len(r)))
+        if ym in fx and r[i_fx] != f"{fx[ym]:.2f}":
             r[i_fx] = f"{fx[ym]:.2f}"; changed += 1
-        if ym in jgb and (len(r) <= i_jgb or r[i_jgb] != f"{jgb[ym]:.3f}"):
+        if ym in fx and BOJ_NOTE in r[i_note]:
+            # FREDの月末値が入ったので、日銀17時値の暫定の備考を消す
+            parts = [x.strip() for x in r[i_note].split(" / ") if BOJ_NOTE not in x]
+            r[i_note] = " / ".join(x for x in parts if x); changed += 1
+        if ym in jgb and r[i_jgb] != f"{jgb[ym]:.3f}":
             r[i_jgb] = f"{jgb[ym]:.3f}"; changed += 1
 
     now_ym = datetime.now(timezone.utc).strftime("%Y-%m")
@@ -108,7 +125,7 @@ def main():
         appended += 1
 
     with open(MARKET, "w", newline="", encoding="utf-8") as f:
-        csv.writer(f, quoting=csv.QUOTE_MINIMAL).writerows(rows)
+        csv.writer(f, quoting=csv.QUOTE_MINIMAL, lineterminator="\r\n").writerows(rows)
 
     print(f"更新セル: {changed} / 追加行: {appended}")
     for r in [x for x in rows[1:] if x and x[0].strip()][-3:]:
