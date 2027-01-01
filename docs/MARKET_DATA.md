@@ -21,7 +21,7 @@ Claudeに頼むときは「docs/MARKET_DATA.md の手順でマーケットデー
 
 | ワークフロー | いつ | 何をする |
 |---|---|---|
-| `.github/workflows/update-market.yml`（`scripts/update_market.py`） | 毎月3日・10日 6:00 JST | 10年国債・ドル円の月末値 |
+| `.github/workflows/update-market.yml`（`scripts/update_market.py`） | 毎月3日〜10日の毎日 6:00 JST（2027-01に毎日へ変更。財務省・FREDの月末値が出た翌朝に入る）、および data/manual.csv を直したとき（2027-01追加） | 10年国債・ドル円の月末値、manual.csv の手入力値 |
 | `.github/workflows/update-kantei.yml`（`scripts/update_kantei.py`、2026-12追加） | 毎月20日〜月末の毎日 7:30 JST | 中古マンション70㎡価格6列（market.csv）と先行指標（kantei_indicators.csv） |
 | `.github/workflows/update-reins.yml`（`scripts/update_reins.py`、2027-01追加） | 毎月10日〜25日の毎日 7:00 JST | 東日本レインズの中古マンション成約・新規登録・在庫（reins.csv） |
 
@@ -51,6 +51,16 @@ Claudeに頼むときは「docs/MARKET_DATA.md の手順でマーケットデー
 - 財務省の jgbcme.csv は「今月分だけ」のファイル。前月分以前は jgbcme_all.csv にある。
 
 ## 3. 手で更新する列（月1回、Claudeに依頼）
+
+### 3-0. 手入力の値は data/manual.csv に書く（2027-01から）
+- 政策金利など手で入れる値は、market.csv を直接直さず、data/manual.csv に1行足す。
+- 形式：`年月,項目,値,備考`（例：`2026-12,政策金利,1.5,日銀：追加利上げ（1.5%化）`）。項目は market.csv の列名（一部でも、1列に決まればよい）。
+- 値が空の行は、値を変えずに備考だけ足す。備考は同じ文がまだ無いときだけ、その月の備考の先頭に「／」でつないで足す。
+- manual.csv を直すと、GitHub の自動処理（update-market.yml）がすぐ動いて market.csv に反映する。Mac や手元の作業は要らない。何度動いても結果は同じ。
+- その年月の行が market.csv に無ければ、行を作ってから入れる。
+- 確認：Actions の「Update market data」が成功し、market.csv の該当行が変わっていること。ログに「manual.csv 反映: ○セル」と出る。
+- 注意：manual.csv に書いた値は、毎回 market.csv に上書きされる。値を直すときは manual.csv の方を直す（market.csv だけ直すと次の実行で戻る）。
+- 入っている主なもの（2027-01）：2026年12月の政策金利1.5%、2026年7〜11月の住宅ローン固定3年・10年（7〜8月は三井住友・三菱UFJの平均、9〜11月は三井住友）、2024年10月〜2026年6月の住宅ローン3本（三井住友の店頭金利。住宅金融支援機構の表の値がこの期間更新されていなかったため差し替え）。
 
 ### 3-1. 政策金利
 - 出典：日本銀行「金融政策決定会合」の公表文（無担保コールレート・オーバーナイト物の誘導目標）。
