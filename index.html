@@ -184,6 +184,14 @@ a.ki-news__title:hover { color: var(--ki-accent); text-decoration: underline; }
 .ki-chartwrap { position: relative; height: 340px; background: var(--ki-card); border: 1px solid var(--ki-line); border-radius: var(--ki-radius); padding: 12px 10px 6px; }
 .ki-report__note { font-size: .8rem; color: var(--ki-sub); margin: 10px 2px 0; }
 .ki-report__period { font-size: .8rem; font-weight: 500; color: var(--ki-sub); margin-left: 6px; }
+.ki-range { display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin: 0 0 6px; }
+.ki-range__label { font-size:.8rem; color: var(--ki-sub); margin-right:2px; }
+.ki-range button { font: inherit; font-size:.76rem; padding:3px 10px; border:1px solid var(--ki-line); border-radius:999px; background: var(--ki-card); color: var(--ki-ink); cursor:pointer; }
+.ki-range button:hover { border-color: var(--ki-accent); }
+.ki-range button.is-on { background: var(--ki-accent); border-color: var(--ki-accent); color:#fff; font-weight:700; }
+.ki-range__now { font-size:.8rem; color: var(--ki-sub); margin-left:4px; }
+.ki-range__hint { font-size:.76rem; color: var(--ki-sub); margin: 0 2px 10px; }
+.ki-range__out { font-weight:700; }
 .ki-data-period { display: inline-block; font-size: .82rem; font-weight: 700; color: var(--ki-accent); background: #eef3f6; border-radius: 999px; padding: 4px 12px; margin: 0 0 14px; }
 .ki-report__desc { font-size: .85rem; color: var(--ki-sub); line-height: 1.75; margin: 10px 2px 4px; }
 .ki-report__desc b { color: var(--ki-ink); font-weight: 700; }
@@ -326,13 +334,14 @@ footer.site-footer { background: rgba(255,255,255,.72); border-top: 1px solid #e
           <span class="ki-section__en">Market</span>
         </div>
         <p class="ki-data-period" id="dataPeriod"></p>
+        <p class="ki-range__hint" id="rangeHint">各グラフの上のボタンで表示期間を切り替えられます（4つのグラフは連動）。グラフ上をドラッグでその範囲を拡大、ダブルクリックで縮小します。</p>
         <div id="reportsBody">
           <h3 class="ki-report__title">金利の推移（変動・固定・政策金利・長期金利）<span class="ki-report__period" id="ratesPeriod"></span></h3>
           <div class="ki-chartwrap"><canvas id="chartRates"></canvas></div>
           <p class="ki-report__desc">
             <b>変動金利・固定3年・固定10年</b>は各行の<b>店頭表示金利（基準金利）</b>です。実際に借りる際の適用金利は、ここから<b>引き下げ幅（優遇幅）</b>を差し引いた水準になります（例：変動は店頭2.475%でも、優遇後はおおむね0.3〜0.7%程度）。<b>政策金利</b>は日銀の政策金利、<b>10年国債</b>は長期金利の代表指標です。
           </p>
-          <p class="ki-report__src">出所：住宅ローン金利（変動・固定3年・固定10年）＝住宅金融支援機構「民間金融機関の住宅ローン金利推移」／政策金利＝日本銀行／10年国債（長期金利）＝財務省「国債金利情報」（月末値）。いずれも月次。</p>
+          <p class="ki-report__src">出所：住宅ローン金利（変動・固定3年・固定10年）＝2026年11月までは住宅金融支援機構「民間金融機関の住宅ローン金利推移」、2026年12月からは都市銀行5行（みずほ・三菱UFJ・三井住友・りそな・埼玉りそな）の店頭金利の中央値（KIRIN算出）／政策金利＝日本銀行／10年国債（長期金利）＝財務省「国債金利情報」（月末値）。いずれも月次。</p>
           <h3 class="ki-report__title">ドル円・日経平均の推移<span class="ki-report__period" id="macroPeriod"></span></h3>
           <div class="ki-chartwrap"><canvas id="chartMacro"></canvas></div>
           <p class="ki-report__note">月次データ。凡例をクリックすると各系列の表示/非表示を切り替えられます。</p>
@@ -342,7 +351,7 @@ footer.site-footer { background: rgba(255,255,255,.72); border-top: 1px solid #e
           <div class="ki-chartwrap"><canvas id="chartCity3"></canvas></div>
           <h3 class="ki-report__title">中古マンション70㎡価格：東京<span class="ki-report__period" id="tokyoPeriod"></span></h3>
           <div class="ki-chartwrap"><canvas id="chartTokyo"></canvas></div>
-          <p class="ki-report__note">中古マンション70㎡・月次。価格データは2014年12月以降。</p>
+          <p class="ki-report__note">中古マンション70㎡・月次。価格データは2010年1月以降。</p>
           <p class="ki-report__src">出所：東京カンテイ（中古マンション70㎡・月次）をもとにKIRIN作成。</p>
         </div>
         <div id="reportsState" class="ki-state" hidden></div>
@@ -480,9 +489,10 @@ function loadTweets(){
 }
 
 /* ---------- 分析レポート：金利/為替/株価の月次グラフ ---------- */
-function whenChartReady(cb){
-  if (typeof Chart !== 'undefined') cb();
-  else setTimeout(() => whenChartReady(cb), 100);
+function whenChartReady(cb, tries = 0){
+  // 拡大用の部品（chartjs-plugin-zoom）も待つ。3秒たっても来なければ、拡大なしで描く
+  if (typeof Chart !== 'undefined' && (typeof ChartZoom !== 'undefined' || tries > 30)) cb();
+  else setTimeout(() => whenChartReady(cb, tries + 1), 100);
 }
 function parseCSV(text){
   const rows = []; let row = [], field = '', q = false;
@@ -505,6 +515,104 @@ function parseCSV(text){
 function toNum(s){ if (s == null) return null; s = String(s).replace(/[",\s]/g, ''); return s === '' ? null : Number(s); }
 
 let rateChart, macroChart, city3Chart, tokyoChart;
+
+/* ---------- 表示期間：4つのグラフを同じ期間で連動させる ---------- */
+const RANGE = { labels: [], charts: [], key: 'all', syncing: false };
+const FINE_POINTER = typeof matchMedia === 'function' && matchMedia('(pointer: fine)').matches;
+function zoomOpts(){
+  // PC：ドラッグで範囲を選んで拡大、Shift＋ドラッグで左右に移動、Ctrl＋ホイールで拡大縮小
+  // スマホ：2本指で広げて拡大（1本指はページのスクロールのまま）
+  return {
+    limits: { x: { minRange: 6 } },
+    pan: { enabled: FINE_POINTER, mode: 'x', modifierKey: 'shift', onPanComplete: ({chart}) => syncFrom(chart) },
+    zoom: {
+      mode: 'x',
+      drag: { enabled: FINE_POINTER, backgroundColor: 'rgba(47,111,176,0.12)', borderColor: 'rgba(47,111,176,0.6)', borderWidth: 1 },
+      wheel: { enabled: FINE_POINTER, modifierKey: 'ctrl' },
+      pinch: { enabled: true },
+      onZoomComplete: ({chart}) => syncFrom(chart)
+    }
+  };
+}
+function setXRange(minIdx, maxIdx){
+  const L = RANGE.labels; if (!L.length) return;
+  minIdx = Math.max(0, Math.min(minIdx, L.length - 1));
+  maxIdx = Math.max(minIdx, Math.min(maxIdx, L.length - 1));
+  RANGE.syncing = true;
+  for (const c of RANGE.charts){
+    if (!c) continue;
+    c.options.scales.x.min = L[minIdx];
+    c.options.scales.x.max = L[maxIdx];
+    c.update('none');
+  }
+  RANGE.syncing = false;
+  RANGE.cur = [minIdx, maxIdx];
+  const txt = `表示中：${L[minIdx].replace('-', '/')}〜${L[maxIdx].replace('-', '/')}`;
+  document.querySelectorAll('.ki-range__now').forEach(el => { el.textContent = txt; });
+}
+function zoomOut(){
+  // 表示している期間を、真ん中を保ったまま2倍に広げる（端に当たったら反対側へ広げる）
+  const L = RANGE.labels; if (!L.length || !RANGE.cur) return;
+  const last = L.length - 1;
+  let [a, b] = RANGE.cur;
+  const w = b - a + 1;
+  if (a === 0 && b === last) return;
+  let na = a - Math.ceil(w / 2), nb = b + Math.ceil(w / 2);
+  if (na < 0) { nb += -na; na = 0; }
+  if (nb > last) { na -= nb - last; nb = last; }
+  na = Math.max(0, na);
+  markRange(na === 0 && nb === last ? 'all' : 'custom');
+  setXRange(na, nb);
+}
+function markRange(key){
+  RANGE.key = key;
+  document.querySelectorAll('.ki-range button[data-range]').forEach(b => b.classList.toggle('is-on', b.dataset.range === key));
+}
+function applyRange(key){
+  const L = RANGE.labels; if (!L.length) return;
+  const last = L.length - 1;
+  let min = 0;
+  if (key === '2010') { const i = L.findIndex(x => x >= '2010-01'); min = i < 0 ? 0 : i; }
+  else if (key !== 'all') { min = Math.max(0, last - Number(key) + 1); }
+  markRange(key);
+  setXRange(min, last);
+}
+function syncFrom(chart){
+  if (RANGE.syncing) return;
+  const sc = chart.scales.x;
+  markRange('custom');
+  setXRange(Math.round(sc.min), Math.round(sc.max));
+}
+function initRangeBar(){
+  if (document.querySelector('.ki-range')) return;
+  // 各グラフの上に、期間ボタンと縮小ボタンを付ける（どのグラフで押しても4つとも同じ期間になる）
+  const html = `<span class="ki-range__label">表示期間</span>
+    <button type="button" data-range="all" class="is-on">全期間</button>
+    <button type="button" data-range="2010">2010年〜</button>
+    <button type="button" data-range="120">10年</button>
+    <button type="button" data-range="60">5年</button>
+    <button type="button" data-range="36">3年</button>
+    <button type="button" data-range="12">1年</button>
+    <button type="button" class="ki-range__out" data-act="out" title="表示期間を2倍に広げる">－ 縮小</button>
+    <span class="ki-range__now"></span>`;
+  document.querySelectorAll('#reportsBody .ki-chartwrap').forEach(w => {
+    const bar = document.createElement('div');
+    bar.className = 'ki-range';
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', 'グラフの表示期間');
+    bar.innerHTML = html;
+    w.parentNode.insertBefore(bar, w);
+    w.addEventListener('dblclick', zoomOut);
+  });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.ki-range button');
+    if (!b) return;
+    if (b.dataset.act === 'out') zoomOut();
+    else applyRange(b.dataset.range);
+  });
+  const hint = $('#rangeHint');
+  if (hint && !FINE_POINTER) hint.textContent = '各グラフの上のボタンで表示期間を切り替えられます（4つのグラフは連動）。2本指で広げると拡大します。';
+}
 async function renderReports(){
   const state = $('#reportsState');
   try {
@@ -540,7 +648,7 @@ async function renderReports(){
       responsive:true, maintainAspectRatio:false,
       interaction:{ mode:'index', intersect:false },
       elements:{ point:{ radius:0, hitRadius:6 } },
-      plugins:{ legend:{ labels:{ boxWidth:12, font:{ size:11 } } } },
+      plugins:{ legend:{ labels:{ boxWidth:12, font:{ size:11 } } }, zoom: zoomOpts() },
       scales:{ x:{ ticks:{ maxTicksLimit:12, autoSkip:true, font:{ size:10 } }, grid:{ display:false } } }
     };
     const ds = (label, data, color, axis) => ({ label, data, borderColor:color, backgroundColor:color, borderWidth:1.6, tension:0.15, spanGaps:false, yAxisID: axis || 'y' });
@@ -563,7 +671,7 @@ async function renderReports(){
         ds('10年国債', jgb, '#7a5aa0')
       ]},
       options:{ ...base, scales:{ ...base.scales,
-        y:{ ticks:{ callback:v=>v+'%', font:{ size:10 } }, title:{ display:true, text:'金利(%)' }, afterFit: fitL },
+        y:{ beginAtZero:true, ticks:{ callback:v=>v+'%', font:{ size:10 } }, title:{ display:true, text:'金利(%)' }, afterFit: fitL },
         y1: spacerR() } }
     });
 
@@ -575,12 +683,12 @@ async function renderReports(){
         ds('日経平均', nk, '#3a6ea5', 'y1')
       ]},
       options:{ ...base, scales:{ ...base.scales,
-        y:{ position:'left', ticks:{ font:{ size:10 } }, title:{ display:true, text:'ドル円' }, afterFit: fitL },
-        y1:{ position:'right', ticks:{ font:{ size:10 } }, grid:{ drawOnChartArea:false }, title:{ display:true, text:'日経平均' }, afterFit: fitR } } }
+        y:{ position:'left', beginAtZero:true, ticks:{ font:{ size:10 } }, title:{ display:true, text:'ドル円' }, afterFit: fitL },
+        y1:{ position:'right', beginAtZero:true, ticks:{ font:{ size:10 } }, grid:{ drawOnChartArea:false }, title:{ display:true, text:'日経平均' }, afterFit: fitR } } }
     });
     if (state) state.hidden = true;
 
-    const yenY = () => ({ position:'right', ticks:{ callback:v=>Number(v).toLocaleString(), font:{ size:10 } }, title:{ display:true, text:'70㎡価格（万円）' }, afterFit: fitR });
+    const yenY = () => ({ position:'right', beginAtZero:true, ticks:{ callback:v=>Number(v).toLocaleString(), font:{ size:10 } }, title:{ display:true, text:'70㎡価格（万円）' }, afterFit: fitR });
 
     if (city3Chart) city3Chart.destroy();
     city3Chart = new Chart($('#chartCity3'), {
@@ -604,6 +712,10 @@ async function renderReports(){
       ]},
       options:{ ...base, scales:{ ...base.scales, y: yenY(), yL: spacerL() } }
     });
+    RANGE.labels = L;
+    RANGE.charts = [rateChart, macroChart, city3Chart, tokyoChart];
+    initRangeBar();
+    applyRange(RANGE.key || 'all');
   } catch (e) {
     if (state){ state.hidden = false; state.textContent = 'グラフデータ(data/market.csv)を読み込めませんでした。'; }
   }
@@ -773,6 +885,8 @@ $('#globalSearch')?.addEventListener('input', e => {
 </script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-zoom/2.2.0/chartjs-plugin-zoom.min.js"></script>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>
