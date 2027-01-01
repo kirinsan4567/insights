@@ -10,6 +10,12 @@ data/market.csv の「ドル円レート」「10年国債金利（長期金利�
 既存行は該当2列だけ更新。まだCSVに無い「完了した月」があれば、
 年月・ドル円・10年国債だけ入れた行を末尾に追加（他列は空欄＝手で埋める）。
 GitHub Actions 上で実行する前提（ネット接続あり）。
+
+あわせて data/manual.csv（手入力の値）を market.csv に反映する。
+- 1行＝「年月,項目,値,備考」。項目は market.csv の列名（例：政策金利）。
+- 値が空なら値は変えず、備考だけ足す。備考は同じ文がまだ無いときだけ先頭に足す。
+- その年月の行が無ければ作る。何度実行しても結果は同じ。
+- 外部データの取得に失敗しても、手入力分の反映は行う。
 """
 
 import csv
@@ -25,6 +31,8 @@ FX_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS"
 JGB_ALL = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv"
 JGB_CUR = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
 BOJ_NOTE = "ドル円：日銀17時値（FRED未公表のため暫定）"
+MANUAL = "data/manual.csv"
+NOTE_SEP = "／"
 
 
 def month_end_map_from_daily(df, date_col, val_col, ndigits):
@@ -84,13 +92,64 @@ def fetch_jgb():
     return month_end_map_from_daily(df, date_col, ten, 3)
 
 
-def main():
-    fx = fetch_fx()
-    jgb = fetch_jgb()
-    print(f"取得: ドル円 {len(fx)}件 / 10年国債 {len(jgb)}件")
+def find_col(h, name):
+    name = name.strip()
+    for j, x in enumerate(h):
+        if x.strip() == name:
+            return j
+    hits = [j for j, x in enumerate(h) if name in x]
+    if len(hits) == 1:
+        return hits[0]
+    raise KeyError(f"manual.csv の項目「{name}」に合う列が1つに決まりません（候補 {len(hits)}件）")
 
+
+def apply_manual(rows):
+    """data/manual.csv の手入力値を rows（market.csv）に反映する。反映したセル数を返す。"""
+    try:
+        m = list(csv.DictReader(open(MANUAL, newline="", encoding="utf-8-sig")))
+    except FileNotFoundError:
+        return 0
+    h = rows[0]
+    i_note = next(j for j, x in enumerate(h) if "備考" in x)
+    changed = 0
+    for e in m:
+        ym = (e.get("年月") or "").strip()
+        item = (e.get("項目") or "").strip()
+        val = (e.get("値") or "").strip()
+        note = (e.get("備考") or "").strip()
+        if not ym or not item:
+            continue
+        col = find_col(h, item)
+        row = next((r for r in rows[1:] if r and r[0].strip() == ym), None)
+        if row is None:
+            row = [""] * len(h)
+            row[0] = ym
+            rows.append(row)
+            body = sorted([r for r in rows[1:] if r and r[0].strip()], key=lambda r: r[0].strip())
+            rows[1:] = body
+        row.extend([""] * (len(h) - len(row)))
+        if val and row[col] != val:
+            row[col] = val; changed += 1
+        if note and note not in row[i_note]:
+            row[i_note] = NOTE_SEP.join(x for x in (note, row[i_note]) if x); changed += 1
+    print(f"manual.csv 反映: {changed}セル")
+    return changed
+
+
+def main():
     rows = list(csv.reader(open(MARKET, newline="", encoding="utf-8")))
     h = rows[0]
+    apply_manual(rows)
+
+    fetch_error = None
+    try:
+        fx = fetch_fx()
+        jgb = fetch_jgb()
+        print(f"取得: ドル円 {len(fx)}件 / 10年国債 {len(jgb)}件")
+    except Exception as e:
+        fetch_error = e
+        fx, jgb = {}, {}
+        print("外部データの取得に失敗（手入力分だけ反映する）:", e, file=sys.stderr)
     i_fx = next(j for j, x in enumerate(h) if "ドル円" in x)
     i_jgb = next(j for j, x in enumerate(h) if "10年国債" in x)
     existing = {r[0].strip() for r in rows[1:] if r and r[0].strip()}
@@ -130,6 +189,9 @@ def main():
     print(f"更新セル: {changed} / 追加行: {appended}")
     for r in [x for x in rows[1:] if x and x[0].strip()][-3:]:
         print("  ", r[0].strip(), "ドル円=", r[i_fx], "10年=", r[i_jgb])
+    if fetch_error:
+        # 失敗で止めると、手入力分のコミットまで行われないので、警告だけ出して続ける
+        print(f"::warning::外部データの取得に失敗したため、ドル円・10年国債は更新していません: {fetch_error}")
 
 
 if __name__ == "__main__":
