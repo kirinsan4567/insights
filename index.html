@@ -183,6 +183,11 @@ a.ki-news__title:hover { color: var(--ki-accent); text-decoration: underline; }
 .ki-report__title:first-child { margin-top: 4px; }
 .ki-chartwrap { position: relative; height: 340px; background: var(--ki-card); border: 1px solid var(--ki-line); border-radius: var(--ki-radius); padding: 12px 10px 6px; }
 .ki-report__note { font-size: .8rem; color: var(--ki-sub); margin: 10px 2px 0; }
+.ki-insight { font-size: .84rem; line-height: 1.7; margin: 10px 2px 0; padding: 10px 12px; background: var(--ki-card); border: 1px solid var(--ki-line); border-left: 3px solid var(--ki-accent); border-radius: 8px; }
+.ki-insight b { font-weight: 700; }
+.ki-insight ul { margin: 4px 0 0; padding-left: 1.2em; }
+.ki-insight li { margin: 1px 0; }
+.ki-reins-opt { font-size: .8rem; color: var(--ki-sub); margin: 6px 2px 10px; display:flex; align-items:center; gap:6px; }
 .ki-report__period { font-size: .8rem; font-weight: 500; color: var(--ki-sub); margin-left: 6px; }
 .ki-range { display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin: 0 0 6px; }
 .ki-range__label { font-size:.8rem; color: var(--ki-sub); margin-right:2px; }
@@ -334,12 +339,12 @@ footer.site-footer { background: rgba(255,255,255,.72); border-top: 1px solid #e
           <span class="ki-section__en">Market</span>
         </div>
         <p class="ki-data-period" id="dataPeriod"></p>
-        <p class="ki-range__hint" id="rangeHint">各グラフの上のボタンで表示期間を切り替えられます（4つのグラフは連動）。グラフ上をドラッグでその範囲を拡大、ダブルクリックで縮小します。</p>
+        <p class="ki-range__hint" id="rangeHint">各グラフの上のボタンで表示期間を切り替えられます（すべてのグラフが連動）。グラフ上をドラッグでその範囲を拡大、ダブルクリックで縮小します。</p>
         <div id="reportsBody">
-          <h3 class="ki-report__title">金利の推移（変動・固定・政策金利・長期金利）<span class="ki-report__period" id="ratesPeriod"></span></h3>
+          <h3 class="ki-report__title">金利の推移（住宅ローン変動・固定、政策金利、長期金利）<span class="ki-report__period" id="ratesPeriod"></span></h3>
           <div class="ki-chartwrap"><canvas id="chartRates"></canvas></div>
           <p class="ki-report__desc">
-            <b>変動金利・固定3年・固定10年</b>は各行の<b>店頭表示金利（基準金利）</b>です。実際に借りる際の適用金利は、ここから<b>引き下げ幅（優遇幅）</b>を差し引いた水準になります（例：変動は店頭2.475%でも、優遇後はおおむね0.3〜0.7%程度）。<b>政策金利</b>は日銀の政策金利、<b>10年国債</b>は長期金利の代表指標です。
+            <b>住宅ローンの変動・固定3年・固定10年</b>は、銀行の<b>店頭表示金利（基準金利）</b>です。固定3年・固定10年は、金利を3年間・10年間固定するタイプのローンの金利です。実際に借りる際の適用金利は、ここから<b>引き下げ幅（優遇幅）</b>を差し引いた水準になります（例：2026年12月の三菱UFJ銀行は、変動の店頭3.625%に対し、条件を満たした場合の適用金利は1.445%）。<b>政策金利</b>は日銀の政策金利、<b>10年国債</b>は長期金利の代表指標です。
           </p>
           <p class="ki-report__src">出所：住宅ローン金利（変動・固定3年・固定10年）＝2026年11月までは住宅金融支援機構「民間金融機関の住宅ローン金利推移」、2026年12月からは都市銀行5行（みずほ・三菱UFJ・三井住友・りそな・埼玉りそな）の店頭金利の中央値（KIRIN算出）／政策金利＝日本銀行／10年国債（長期金利）＝財務省「国債金利情報」（月末値）。いずれも月次。</p>
           <h3 class="ki-report__title">ドル円・日経平均の推移<span class="ki-report__period" id="macroPeriod"></span></h3>
@@ -353,6 +358,23 @@ footer.site-footer { background: rgba(255,255,255,.72); border-top: 1px solid #e
           <div class="ki-chartwrap"><canvas id="chartTokyo"></canvas></div>
           <p class="ki-report__note">中古マンション70㎡・月次。価格データは2010年1月以降。</p>
           <p class="ki-report__src">出所：東京カンテイ（中古マンション70㎡・月次）をもとにKIRIN作成。</p>
+
+          <h3 class="ki-report__title">中古マンション成約坪単価（実際に売れた価格）<span class="ki-report__period" id="reinsPeriod1"></span></h3>
+          <label class="ki-reins-opt"><input type="checkbox" id="reinsSmooth"> 成約の値を3か月平均でならす（都心3区は件数が少なく、月ごとの振れが大きいため）</label>
+          <div class="ki-chartwrap"><canvas id="chartReinsPrice"></canvas></div>
+          <div class="ki-insight" id="reinsInsight1"></div>
+          <p class="ki-report__note">上のカンテイの価格は「売り出し価格」、ここは「成約価格（実際に売れた価格）」。坪単価＝㎡単価×3.3058。</p>
+
+          <h3 class="ki-report__title">在庫月数（今の在庫が、何か月で売り切れるか）<span class="ki-report__period" id="reinsPeriod2"></span></h3>
+          <div class="ki-chartwrap"><canvas id="chartReinsMonths"></canvas></div>
+          <div class="ki-insight" id="reinsInsight2"></div>
+          <p class="ki-report__note">在庫月数＝月末の在庫件数÷直近12か月の平均成約件数。数字が大きいほど、買い手に比べて売り物が多い。</p>
+
+          <h3 class="ki-report__title">売り出しと成約の坪単価の差<span class="ki-report__period" id="reinsPeriod3"></span></h3>
+          <div class="ki-chartwrap"><canvas id="chartReinsGap"></canvas></div>
+          <div class="ki-insight" id="reinsInsight3"></div>
+          <p class="ki-report__note">差＝新規登録（その月に売り出された物件）の坪単価÷成約の坪単価−1。売り出し値と実際に売れた値の開き。物件の中身（築年数・広さ・立地）の違いも含む。首都圏全体は、売り出しに都内の高い物件が多く混ざり差が大きく出るため載せていない。</p>
+          <p class="ki-report__src">出所：公益財団法人 東日本不動産流通機構「月例速報 Market Watch」データ編（中古マンション）をもとにKIRIN作成。地域区分：都心3区＝千代田・中央・港、城南＝品川・大田・目黒・世田谷、城西＝新宿・渋谷・杉並・中野、城東＝台東・江東・江戸川・墨田・葛飾・足立・荒川、城北＝文京・豊島・北・板橋・練馬。</p>
         </div>
         <div id="reportsState" class="ki-state" hidden></div>
       </section>
@@ -515,6 +537,102 @@ function parseCSV(text){
 function toNum(s){ if (s == null) return null; s = String(s).replace(/[",\s]/g, ''); return s === '' ? null : Number(s); }
 
 let rateChart, macroChart, city3Chart, tokyoChart;
+let reinsPriceChart, reinsMonthsChart, reinsGapChart;
+
+/* ---------- 東日本レインズ（成約・新規登録・在庫）：data/reins.csv ---------- */
+const REINS_AREAS = [
+  // 隣り合う線を見分けやすいよう、色相の離れた色にする
+  ['都心3区', '#e0932f'], ['城南地区', '#2f8f4e'], ['城西地区', '#d6457a'],
+  ['城東地区', '#2f6fb0'], ['城北地区', '#7a57b5'], ['多摩地区', '#8c6d46'], ['首都圏', '#333333']
+];
+const REINS = { L: null, d: null };
+function reinsSeries(L, d, area, kind, field){
+  return L.map(ym => { const r = d[`${ym}|${area}|${kind}`]; return r ? r[field] : null; });
+}
+function movAvg(a, n){
+  return a.map((v, i) => {
+    if (i < n - 1) return null;
+    const w = a.slice(i - n + 1, i + 1);
+    return w.some(x => x == null) ? null : w.reduce((p, q) => p + q, 0) / n;
+  });
+}
+function lastIdx(a){ for (let i = a.length - 1; i >= 0; i--) if (a[i] != null) return i; return -1; }
+function pct(a, b){ return (a != null && b) ? (a / b - 1) * 100 : null; }
+function sgn(x, d = 1){ return x == null ? '−' : (x > 0 ? '+' : '') + x.toFixed(d); }
+function avgYear(L, a, y){ const v = L.map((ym, i) => ym.startsWith(y) ? a[i] : null).filter(x => x != null); return v.length ? v.reduce((p, q) => p + q, 0) / v.length : null; }
+
+async function renderReins(L, h){
+  const res = await fetch('data/reins.csv', { cache: 'no-store' });
+  if (!res.ok) throw new Error('reins.csv not found');
+  const rows = parseCSV(await res.text()); rows.shift();
+  const d = {};
+  let first = null, last = null;
+  for (const r of rows){
+    const ym = (r[0] || '').trim(); if (!/^\d{4}-\d{2}$/.test(ym)) continue;
+    d[`${ym}|${r[1]}|${r[2]}`] = { n: toNum(r[3]), tsubo: toNum(r[5]) };
+    if (!first || ym < first) first = ym; if (!last || ym > last) last = ym;
+  }
+  REINS.L = L; REINS.d = d;
+  const fmt = s => s.replace('-', '/');
+  ['#reinsPeriod1', '#reinsPeriod2', '#reinsPeriod3'].forEach(id => { const el = $(id); if (el) el.textContent = `（${fmt(first)}〜${fmt(last)}）`; });
+  drawReins(h);
+  const sm = $('#reinsSmooth');
+  if (sm && !sm.dataset.ready){ sm.dataset.ready = '1'; sm.addEventListener('change', () => { drawReins(h); RANGE.charts = [rateChart, macroChart, city3Chart, tokyoChart, reinsPriceChart, reinsMonthsChart, reinsGapChart]; if (RANGE.cur) setXRange(RANGE.cur[0], RANGE.cur[1]); }); }
+}
+
+function drawReins(h){
+  const { L, d } = REINS; if (!L) return;
+  const smooth = $('#reinsSmooth')?.checked;
+  const rightY = (title, cb) => ({ position:'right', beginAtZero:true, ticks:{ callback: cb, font:{ size:10 } }, title:{ display:true, text:title }, afterFit: h.fitR });
+  const price = {}, months = {}, gap = {};
+  for (const [a] of REINS_AREAS){
+    let p = reinsSeries(L, d, a, '成約', 'tsubo');
+    let q = reinsSeries(L, d, a, '新規登録', 'tsubo');
+    const cnt = reinsSeries(L, d, a, '成約', 'n');
+    const stock = reinsSeries(L, d, a, '在庫', 'n');
+    if (smooth){ p = movAvg(p, 3); }
+    price[a] = p;
+    const avg12 = movAvg(cnt, 12);
+    months[a] = stock.map((v, i) => (v != null && avg12[i]) ? v / avg12[i] : null);
+    gap[a] = q.map((v, i) => (v != null && p[i]) ? (v / p[i] - 1) * 100 : null);
+  }
+  const mk = (id, prev, series, yTitle, cb, tip, skip = []) => {
+    if (prev) prev.destroy();
+    return new Chart($(id), {
+      type:'line',
+      data:{ labels:L, datasets: REINS_AREAS.filter(([a]) => !skip.includes(a)).map(([a, c]) => ({ ...h.ds(a, series[a].map(v => v == null ? null : Math.round(v * 10) / 10), c), borderDash: a === '首都圏' ? [5, 3] : undefined, pointRadius:0 })) },
+      options:{ ...h.base, plugins:{ ...h.base.plugins, tooltip:{ ...h.base.plugins.tooltip, callbacks:{ label: c => `${c.dataset.label}：${tip(c.parsed.y)}` } } }, scales:{ ...h.base.scales, y: rightY(yTitle, cb), yL: h.spacerL() } }
+    });
+  };
+  reinsPriceChart = mk('#chartReinsPrice', reinsPriceChart, price, '成約坪単価（万円/坪）', v => Number(v).toLocaleString(), v => `${Math.round(v).toLocaleString()}万円/坪`);
+  reinsMonthsChart = mk('#chartReinsMonths', reinsMonthsChart, months, '在庫月数（か月）', v => v, v => `${v.toFixed(1)}か月`);
+  // 首都圏は、売り出しに都内の高い物件が多く混ざるため差が大きく出る（値引きの大きさとは別物）。このグラフでは外す
+  reinsGapChart = mk('#chartReinsGap', reinsGapChart, gap, '差（%）', v => v + '%', v => `${sgn(v)}%`, ['首都圏']);
+  renderReinsInsights(L, price, months, gap, smooth);
+}
+
+function renderReinsInsights(L, price, months, gap, smooth){
+  const fmt = s => s.replace('-', '/');
+  const li = [], lm = [], lg = [];
+  let ym = '';
+  for (const [a] of REINS_AREAS){
+    const p = price[a], i = lastIdx(p); if (i < 0) continue;
+    ym = L[i];
+    let pk = -1; p.forEach((v, j) => { if (v != null && j <= i && (pk < 0 || v > p[pk])) pk = j; });
+    const yoy = i >= 12 ? pct(p[i], p[i - 12]) : null;
+    const fromPk = pct(p[i], p[pk]);
+    li.push(`<li><b>${a}</b>：${Math.round(p[i]).toLocaleString()}万円/坪（前年同月比 ${sgn(yoy)}%、ピーク ${fmt(L[pk])} の ${Math.round(p[pk]).toLocaleString()}万円から ${sgn(fromPk)}%）</li>`);
+    const m = months[a], k = lastIdx(m);
+    if (k >= 0) lm.push(`<li><b>${a}</b>：${m[k].toFixed(1)}か月（1年前 ${m[k - 12] != null ? m[k - 12].toFixed(1) : '−'}か月、2019年平均 ${avgYear(L, m, '2019')?.toFixed(1) ?? '−'}か月）</li>`);
+    const g = gap[a], t = lastIdx(g);
+    if (t >= 0 && a !== '首都圏') lg.push(`<li><b>${a}</b>：${sgn(g[t])}%（1年前 ${sgn(g[t - 12])}%、2019年平均 ${sgn(avgYear(L, g, '2019'))}%）</li>`);
+  }
+  const note = smooth ? '（3か月平均）' : '';
+  const set = (id, head, items) => { const el = $(id); if (el) el.innerHTML = `${head}<ul>${items.join('')}</ul>`; };
+  set('#reinsInsight1', `<b>${fmt(ym)}時点の成約坪単価${note}</b>`, li);
+  set('#reinsInsight2', `<b>${fmt(ym)}時点の在庫月数</b>`, lm);
+  set('#reinsInsight3', `<b>${fmt(ym)}時点の売り出しと成約の差${note}</b>`, lg);
+}
 
 /* ---------- 表示期間：4つのグラフを同じ期間で連動させる ---------- */
 const RANGE = { labels: [], charts: [], key: 'all', syncing: false };
@@ -543,6 +661,7 @@ function setXRange(minIdx, maxIdx){
     if (!c) continue;
     c.options.scales.x.min = L[minIdx];
     c.options.scales.x.max = L[maxIdx];
+    c.stop();            // 描き始めの動き（アニメーション）が残っていると古い位置で描かれるので止める
     c.update('none');
   }
   RANGE.syncing = false;
@@ -611,7 +730,7 @@ function initRangeBar(){
     else applyRange(b.dataset.range);
   });
   const hint = $('#rangeHint');
-  if (hint && !FINE_POINTER) hint.textContent = '各グラフの上のボタンで表示期間を切り替えられます（4つのグラフは連動）。2本指で広げると拡大します。';
+  if (hint && !FINE_POINTER) hint.textContent = '各グラフの上のボタンで表示期間を切り替えられます（すべてのグラフが連動）。2本指で広げると拡大します。';
 }
 async function renderReports(){
   const state = $('#reportsState');
@@ -648,7 +767,9 @@ async function renderReports(){
       responsive:true, maintainAspectRatio:false,
       interaction:{ mode:'index', intersect:false },
       elements:{ point:{ radius:0, hitRadius:6 } },
-      plugins:{ legend:{ labels:{ boxWidth:12, font:{ size:11 } } }, zoom: zoomOpts() },
+      plugins:{ legend:{ labels:{ boxWidth:12, font:{ size:11 } } }, zoom: zoomOpts(),
+        // マウスを置いた月のラベルは、値の大きい順に並べる（線の上下の順と同じになる）
+        tooltip:{ itemSort: (a, b) => (b.parsed.y ?? -Infinity) - (a.parsed.y ?? -Infinity) } },
       scales:{ x:{ ticks:{ maxTicksLimit:12, autoSkip:true, font:{ size:10 } }, grid:{ display:false } } }
     };
     const ds = (label, data, color, axis) => ({ label, data, borderColor:color, backgroundColor:color, borderWidth:1.6, tension:0.15, spanGaps:false, yAxisID: axis || 'y' });
@@ -664,11 +785,11 @@ async function renderReports(){
     rateChart = new Chart($('#chartRates'), {
       type:'line',
       data:{ labels:L, datasets:[
-        ds('変動金利', vr, '#d64545'),
-        ds('固定3年', f3, '#2f8f4e'),
-        ds('固定10年', f10, '#2f6fb0'),
-        ds('政策金利', pol, '#e0932f'),
-        ds('10年国債', jgb, '#7a5aa0')
+        ds('住宅ローン 変動（店頭）', vr, '#d64545'),
+        ds('住宅ローン 固定3年（店頭）', f3, '#2f8f4e'),
+        ds('住宅ローン 固定10年（店頭）', f10, '#2f6fb0'),
+        ds('政策金利（日銀）', pol, '#e0932f'),
+        ds('10年国債（長期金利）', jgb, '#7a5aa0')
       ]},
       options:{ ...base, scales:{ ...base.scales,
         y:{ beginAtZero:true, ticks:{ callback:v=>v+'%', font:{ size:10 } }, title:{ display:true, text:'金利(%)' }, afterFit: fitL },
@@ -712,8 +833,9 @@ async function renderReports(){
       ]},
       options:{ ...base, scales:{ ...base.scales, y: yenY(), yL: spacerL() } }
     });
+    try { await renderReins(L, { base, ds, spacerL, fitR }); } catch (e) { console.warn('reins', e); }
     RANGE.labels = L;
-    RANGE.charts = [rateChart, macroChart, city3Chart, tokyoChart];
+    RANGE.charts = [rateChart, macroChart, city3Chart, tokyoChart, reinsPriceChart, reinsMonthsChart, reinsGapChart];
     initRangeBar();
     applyRange(RANGE.key || 'all');
   } catch (e) {
