@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '0 21 2,9 * *'   # 毎月3日 06:00 JST（前日21:00 UTC）に実行
   workflow_dispatch:        # 手動実行も可
+  push:                     # 手入力ファイルを直したら、すぐ反映する
+    branches: [main]
+    paths:
+      - 'data/manual.csv'
+      - 'scripts/update_market.py'
 permissions:
   contents: write
 concurrency:
@@ -18,7 +23,7 @@ jobs:
           python-version: '3.12'
       - name: Install deps
         run: pip install pandas requests
-      - name: Update market.csv (ドル円・10年国債の月末値)
+      - name: Update market.csv (ドル円・10年国債の月末値＋manual.csv の手入力)
         run: python scripts/update_market.py
       - name: Commit
         run: |
