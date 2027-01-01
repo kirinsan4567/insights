@@ -1,7 +1,7 @@
 name: Update market data
 on:
   schedule:
-    - cron: '0 21 2,9 * *'   # 毎月3日 06:00 JST（前日21:00 UTC）に実行
+    - cron: '0 21 2-9 * *'   # 毎月3日〜10日の毎日 06:00 JST（前日21:00 UTC）。財務省・FREDの月末値が出た翌朝に入る
   workflow_dispatch:        # 手動実行も可
   push:                     # 手入力ファイルを直したら、すぐ反映する
     branches: [main]
