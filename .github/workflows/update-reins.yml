@@ -1,0 +1,30 @@
+name: Update REINS data
+on:
+  schedule:
+    - cron: '0 22 9-24 * *'   # 毎月10日〜25日の毎日 7:00 JST（前日22:00 UTC）。データ編は10日前後に公表
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-reins
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Update reins.csv（東日本レインズ 月例速報 データ編）
+        run: python scripts/update_reins.py
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/reins.csv
+          git commit -m "update REINS data" || echo "no changes"
+          git pull --rebase --autostash origin main
+          git push
